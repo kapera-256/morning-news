@@ -1,0 +1,14 @@
+{
+  "maxPerTopic": 20,
+  "maxPerSource": 4,
+  "exclude": ["枚目の写真", "株価・株式情報", "株価・株主優待", "投資信託情報", "画像ページ", "画像ギャラリー", "ページ目)"],
+  "topics": [
+    { "id": "ai", "name": "AI", "days": 2, "search": ["生成AI OR 人工知能", "OpenAI OR Anthropic OR Gemini"] },
+    { "id": "gamedev", "name": "ゲーム開発", "days": 4, "search": ["ゲーム開発 OR Unity OR \"Unreal Engine\" OR インディーゲーム"] },
+    { "id": "badminton", "name": "バドミントン", "days": 3, "search": ["バドミントン 日本代表 OR 選手権 OR BWF OR S/Jリーグ", "バドミントン"] },
+    { "id": "pokemon", "name": "ポケモン", "days": 2, "search": ["ポケモン"], "exclude": ["集め方", "攻略", "入手方法", "使い方", "使い道", "出現場所"] },
+    { "id": "politics", "name": "政治", "days": 3, "search": ["国会 (審議 OR 答弁 OR 質疑 OR 法案 OR 委員会)", "国会"] },
+    { "id": "jobs", "name": "就職", "days": 4, "search": ["就活 OR 就職活動 OR 新卒採用"], "exclude": ["先輩に聞きました"] },
+    { "id": "economy", "name": "経済", "days": 2, "search": ["日本経済 OR 日銀 OR 物価 OR 賃上げ", "日経平均"] }
+  ]
+}
