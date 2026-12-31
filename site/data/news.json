@@ -1,52 +1,136 @@
 {
- "updatedAt": "2026-12-30T01:30:34.427Z",
+ "updatedAt": "2026-12-31T01:16:23.114Z",
  "topics": [
   {
    "id": "ai",
    "name": "AI",
-   "updatedAt": "2026-12-30T01:30:34.427Z",
+   "updatedAt": "2026-12-31T01:16:23.114Z",
    "articles": [
     {
-     "id": "34aa8ad36bbc",
-     "title": "小室哲哉全盛期のリアル、怪しい生成AIほどいい曲を作る、月300万円の散財制限…avex松浦勝人の人気コラム2026年BEST5",
-     "source": "GOETHE[ゲーテ]",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91RXRDaHo3cGpoRkU4VVY5VkY2MjBHOXl2SmtEbWMwclpVczJqbEpObFFqYVROcXNtRGkxTmpTbV96RWFlcnJDeFc3MDB1d0RyVmNkVHF0ZTBxdGswUUwwc3dDTEhucURF?oc=5",
-     "publishedAt": "2026-12-30T01:20:00.000Z"
-    },
-    {
-     "id": "fa0356552b3a",
-     "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果",
+     "id": "8f929c148a6d",
+     "title": "真鍋大度が明かす、生成AIへの“相反する感情” 進化するアウトプットと人間回帰という予想の間で思うこと（リアルサウンド）",
      "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlYkl4eVY4OGhvRjdFMFVzT2tuQVRmMWVTVUd4Y0ExSGc4MXJqMXpLZnFPRUNGNGtadlplMjNxY2dqc3pEeUp5dlNEcE9PNDcyMWtHTkNidmg5ODBnSjhWa1U0NEZpbG1PdlllbmVJNkp3djAwemJqVmJINXV5T0k?oc=5",
-     "publishedAt": "2026-12-30T01:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aMzFLZXc5NEFCSmJYQjVjNEI4T0x6cmliVDl1NjhCQXAxcWlsd3QzUkR6a1RJcG9STmRmVnRRMEc3M2VYOERIaVM0UGFTWTE0YTJkcUNOX1VOaEZlZXNSdzgyVXFkNFRBbGlvWHg4SzEzQmh3ZWpXZXZZeEhNTW8?oc=5",
+     "publishedAt": "2026-12-31T01:00:30.000Z"
     },
     {
-     "id": "ba2de07a5f00",
-     "title": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場",
-     "source": "株式会社エクサウィザーズ",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MclowNDlhdy1uVTBpbEdDT20xMlpCVXVTUWZRU3I3VzBSY1lBamt1akNPQnViMjMzMFBIajNJRGlhaDZwLXg3MUg5c3RFTWNpTmhZbnVvbURYWVZWZ1V5VTZ1bmJqUQ?oc=5",
-     "publishedAt": "2026-12-30T00:03:20.000Z"
+     "id": "c4f94e6fc997",
+     "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線",
+     "source": "美術手帖",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
+     "publishedAt": "2026-12-31T00:27:39.000Z"
     },
     {
-     "id": "2890ee737185",
-     "title": "OpenAIがIPOに向けて「ユーザー数より収益」へ方針転換 — 評価額1.25兆ドルに投資家の懐疑論も",
+     "id": "54ebdaad945f",
+     "title": "Anthropic、AIが後継AIを開発する「再帰的自己改善」は2027年夏にも ホワイトカラー業務を担えるモデルの開発を予測との報道",
+     "source": "Ledge.ai",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hQjZ0Y0tkUEk1QVNhLUZjM29yQUE2aEFWMXRxMy1KaFBuOV9nS0Y4RkprcktZLXAwanJ2Tl9hRUpoeW90eVZrOTAxZXVqcTVXZ1ROYlFmLUFTREZUSVNFU25fcFNPN1BPN05CYlItZHgxQ2dSN2c?oc=5",
+     "publishedAt": "2026-12-31T00:06:04.000Z"
+    },
+    {
+     "id": "38cd60f34555",
+     "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+     "source": "NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QVXNnZnlhdVp6dDVZUkItUVpWOWM5NUFPSnZ4WmNoWVY2WGdGc3c1VzAyUjlRZnBhV0wwdmdfdVRzMmZmSHRKYWppclAyLVZQQzAwYzVJaXNmMGZRLW5V?oc=5",
+     "publishedAt": "2026-12-30T23:51:44.000Z"
+    },
+    {
+     "id": "2e0759e2d9f5",
+     "title": "AnthropicがClaude Opus 5.6でゼロデータ保持契約を制限 — セキュリティを理由に企業顧客に30日保持を義務付け",
      "source": "ai.freelance-job.com",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13LUsyWElsLU1paXgyWHVJM0V5bXl2R3hseFlrdDJIc1V4SFZaTk52Z2VES3NGVUdnVEJYUVhmX1R0b0lBLWJsdXdzVmtKNkZsbWhWRi0tSmtfZ0dDaXhxdzVaa0kzcURnd1I4RWhB?oc=5",
-     "publishedAt": "2026-12-29T23:35:55.000Z"
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HRzhDc0g5SEdyZjhpek92bTNjRkgxX2lTdlllTFg2NEp2Qk1iNXJEekFiVktoR2NUNFgzQU9nQzJXUVBiZll3TWpvOTQ0REl2aUtncUdrOU9oSlk2MlZ2bDZnLXJzZ0pOdGI0MmRn?oc=5",
+     "publishedAt": "2026-12-30T23:37:02.000Z"
     },
     {
-     "id": "99bc491708ff",
-     "title": "生成ＡＩ「ジェミニ」のプログラムコード盗まれる、サイバー攻撃で サービスは正常稼働",
-     "source": "新潟日報",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9odkxxb3RFWjNwaEdUdzFDME8xeXFOMm1ITUh5X3JTT2lxby1ZdjAxWjE4Y3F2cmM4SG4yZ21VdGVDTWhHdFU4VGJFdHlqa1hodG1XMXRVQWRMYm14Ync?oc=5",
-     "publishedAt": "2026-12-29T23:35:00.000Z"
+     "id": "ed86d077f480",
+     "title": "OpenAIハードウェア担当副社長が言及：自社ウエハー工場建設を排除せず ブロードコムの157億ドル融資がJalapeño量産への道を開く",
+     "source": "BigGo ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Da3MwWi1YTTJUMmgwbWgybFJhNlB0dnhEc2F6dko2MzhzM3Z0aXRBUE50UlF3NjJVODIydEg3QUJmQUV6NF9RaDR5a214eHBFRlNGWDBuaHpWNmdHamJvZlE3UzAtanVySDJOejNKM3hMWHRm?oc=5",
+     "publishedAt": "2026-12-30T23:35:00.000Z"
     },
     {
-     "id": "9a0dcb656182",
-     "title": "「先回りするクルマ」へ 中国・バイトダンス、生成AI「豆包」を車両に直接搭載",
-     "source": "36Kr Japan",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUTlA5T0NtVzVTZU53aHFFczBJUHdoc1NSZXRaSkpXRWhaa3dYbkYzeHpkeXNsdXlpNlBz?oc=5",
-     "publishedAt": "2026-12-29T23:03:58.000Z"
+     "id": "3ff282402242",
+     "title": "アングル：ＡＩリスク、保険業界の試練に 補償と責任の判断難しく",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQzdyVkI2Yl9hdEx4VFVhVHFpODNlRWZKTS1aTi1PeGVEUGFYYnBIX18yeTEydG1IUkRtbmpPRTVPc2N5RXctdDUzUkVmbG1RdnFPa3FWNHNVMVJxMnF6cW0wSmxwYnlvUzJmWENacDA3Tnc2SGMyeFphZWxhQm81ZHlUUDljeTZsREE?oc=5",
+     "publishedAt": "2026-12-30T22:56:51.000Z"
+    },
+    {
+     "id": "492b7d227fa9",
+     "title": "Google、アンソロピックとOpenAIに続いて、Geminiの暗号研究を制限",
+     "source": "Business Insider Japan",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkY5V2llc1FlVVVWaHV0Ml8wbDBxMjNzajMtNFRTN3VneTJrRlRQa05ZTFkzeC1VNmdfM1Q4Q1I1MDA0T0RKUjVWUG5qbnpxS3FZVXJMSHBBREFON0Y5WmlwTU9xYTJzSjV2NUt6S3NuTDFqOXlaZTZFQ1ZIb2hPX2EwajM3cGp3emxpQVZrTFpxa1J6Q1NwM3czaUhWRWVMQ1NTNUlwUUtmMllWQ2xqSnpndDB4UQ?oc=5",
+     "publishedAt": "2026-12-30T22:30:00.000Z"
+    },
+    {
+     "id": "bfb78070f0e8",
+     "title": "Kimi K3.2 Flash vs Gemini 3.8 Flash: Price and Speed Gap",
+     "source": "OrcaRouter",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmMVU3VV9UUTk5TGNJdkNIeExXcG5nc0c3aHQ4WGZrT3AxLWMyWmExUFZkRjJvb2RvWjNKYXEtQkNDS2JwTllOOTQtLVlZeFBxZVVnY09fTUNxaFdIci01emZmWGFRQjk1ZkRxVFl1VjV4WWNsMDNEMA?oc=5",
+     "publishedAt": "2026-12-30T19:35:27.000Z"
+    },
+    {
+     "id": "198fdde819fd",
+     "title": "生成AIが作った偽文献、昨年の引用13万件に迫る",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPczhUYTlid19qQVpXWWZJeDMxaE9nQmwtcDBkTjFtWmp6Ui1GM0pOT09lMUp3a1BPOEp4UXBiRWFBRGdGTEU4a2c2UUtwakVScFVZUFJyMjV0X0lVc1JIZjdGY2lKS0xFX1Fqek1rbUwtdE5wOXRQb3NxeTlhMUdSUg?oc=5",
+     "publishedAt": "2026-12-30T15:37:00.000Z"
+    },
+    {
+     "id": "50c0c879f6ad",
+     "title": "【開催報告】日本産業精神保健学会 産業保健看護職部会のAI研修会に、パパゲーノ代表の田中が登壇。「守りと攻め」で、健康情報を守りながら生成AIを業務に活かす方法を解説",
+     "source": "PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uc3hpR2lsc0syVHZWOVE0cTEtVHBOandwcnBJNElkUERYY3NjVHgzY29vSVVuY284eXlEcGdRdUFqRC0xbzdVUUNaR0tTWkZQajZDcVcxUXNlVzdkaFhhRUhUX1daQWNrWHNF?oc=5",
+     "publishedAt": "2026-12-30T14:10:01.000Z"
+    },
+    {
+     "id": "8a8e61928a51",
+     "title": "2027年の人工知能とデータ・センターに影響する三つの動向 〜 ハードウェア需要の急増と通信網防御が重要点に",
+     "source": "U.S. FrontLine",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1PU2IyS19zWi1pdFl4U3pkTjlSaDVRQmpLZ0pta3BvRkZhWGFTSE1XQXhHM0dnZEY2MHEyNldxUFdJdw?oc=5",
+     "publishedAt": "2026-12-30T13:04:58.000Z"
+    },
+    {
+     "id": "8286529aa5a3",
+     "title": "九州国立博物館、“チャレンジング”なポスター…「生成AI使用していない」説明を訂正・謝罪「制作過程において一部に生成AI利用」",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44ZndJX2ZDV2VlR2FJWC10X1l2QUpraml2bHp5SGpWS2tnNWJ6SmFyQ3ZIaTM5NEZPaXdyOUNob01XUjZCOG1LOTFhc2w1U0ZFMFd0U3dJNm1wZ2RXWEdlVjJnMkdmdHdIMGw0dU5HVE1CUXk3MDhJWg?oc=5",
+     "publishedAt": "2026-12-30T11:08:18.000Z"
+    },
+    {
+     "id": "cc54760b859b",
+     "title": "生成AI活用の「3つの100」達成 川崎汽船、統合運用力に厚み",
+     "source": "ニッキンONLINE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xVG1NeDNzaGFMYWIwb0FNd3ZNd1l6M1o3c213d3BacURHTVQ1UFpIQ1pPQV8talFJS3JXSFNxdWphd3RXNlRLNWp0bFAwM3dNQmk4MmF3?oc=5",
+     "publishedAt": "2026-12-30T09:10:00.000Z"
+    },
+    {
+     "id": "b68bb7de16f6",
+     "title": "生成ＡＩ「ジェミニ」のプログラムのコード、サイバー攻撃で流出…モデル改ざんは確認されず",
+     "source": "読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LT09mR2tMRGZNenAxdUk4UjhUXy1zdUJvXzM0VjQzVUc3b2hjdmQ1RlFRbGlaVUZrT0V1NklDTlQ4TXA3X19xczVWLVVOckVnQzRHMzcyUkdsQjhyUFd0Uk1aUlY?oc=5",
+     "publishedAt": "2026-12-30T08:29:00.000Z"
+    },
+    {
+     "id": "9b29e9fdd249",
+     "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+     "source": "GIGAZINE",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LaWVjRDVWUDhubXJDMnpicThqd0lDZXh1TFNhMzhqaGlqYkZKeXk4VGlQcWhHMlV4WVUyVkVkTFFoTnVtdm9XNDl6ckZRNFkzTXMtQVFta05RV3NyMHhOdE9SZmRiaUE?oc=5",
+     "publishedAt": "2026-12-30T07:35:00.000Z"
+    },
+    {
+     "id": "de05e0eb401d",
+     "title": "グーグルの生成AIコード、サイバー攻撃で盗難 システムに侵入",
+     "source": "毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ENHZzeHFEaVNpbjdZcGpUNGJha1gwb1dyVmZ0cEdnS2pZSjRmWHVSVWtZYUtDV1FrRHNkT0RTLXNpM2V2TlhfY2RXaVVjcy10WGNMZm5sX09PYTZLc2ptQ3FobjBwWmlo?oc=5",
+     "publishedAt": "2026-12-30T06:43:39.000Z"
+    },
+    {
+     "id": "bf65a6ac9f68",
+     "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
+     "source": "Impress Watch",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2NnNBWEF6RGt6WTh4YndSRmtfbXBfbmZCcmRscVJ3TUlBU2hpRHNET1ZpM203YVZ6YlRKM1hvRTdSQTBIYkg4X3RIcHlkM0xwMkczWVVReExvSmxXTHJlc0w4V2E?oc=5",
+     "publishedAt": "2026-12-30T01:31:35.000Z"
     },
     {
      "id": "26063adfe9b2",
@@ -56,130 +140,81 @@
      "publishedAt": "2026-12-29T22:29:31.000Z"
     },
     {
-     "id": "c4f94e6fc997",
-     "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線",
-     "source": "美術手帖",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
-     "publishedAt": "2026-12-29T22:04:17.000Z"
-    },
-    {
      "id": "aa937d270f51",
      "title": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】",
      "source": "ITmedia",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xU2JEcldBTVkzTXJmRjB3U2VDQVlrUXh5dlRuMjQ1MWJFaEoteXEzZ2EyM3FXMkRjU045QXpXSDlFVThEX01yeEs4aEY5azU4c3dLS3YzREwzOVd1TnF5RjM5YWh1dURfN0hYU3NYa1Yydw?oc=5",
      "publishedAt": "2026-12-29T22:00:00.000Z"
-    },
-    {
-     "id": "7878d8aaa228",
-     "title": "ChatGPT、Claude、Gemini、Copilot 2026年の進化から見える“使いこなし”の最適解",
-     "source": "ITmedia",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80X2RySjdEcVlKNF8zVFF5aGlDdk8xS3JVd1d5TGM5Rk9ITW92QTNSNzdjNVN5cVc0TkEwaVd5anA5RUgwbDVwQW9rZXlxWEZXSnZaN2VUbDEtcTBaNkp2LWsxWmNTSlNsNERXanBoZkFxdw?oc=5",
-     "publishedAt": "2026-12-29T22:00:00.000Z"
-    },
-    {
-     "id": "d79b2b944ba8",
-     "title": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
-     "source": "CNET Japan",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02dWZJUVFCZURxQjQtMUVuSE93b3VhcVVYNjRwUFZQaWxwSjh0Mkd1enk4RkpRcjJVVEZSVW9HNUJfVU9YYzdFbTU2c3hFRzJ5QVE?oc=5",
-     "publishedAt": "2026-12-29T21:51:00.000Z"
-    },
-    {
-     "id": "92ca53264fb7",
-     "title": "Geminiの未来を作るデザインチームが挑む、シンプルさと高機能の綱渡り…グーグルは「次の10億人」獲得を目指す",
-     "source": "Business Insider Japan",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb2xZcnlPajd4THdULTdqN2xSdUFrTzYxc2FOX1hwRGpQcEZUVmlrZnUzVk5rT1FYZ0dxU3pXTU9ydlFSaXpZVW9HRWhzSFF4bldRZFNldFM3dUw4SjMtTllmYzc2N2hXdWxLWkI3OE5GYURUVi1fY2l6X0pMSkVVRjVPbjRFNTBUcUVKMUdVQU94TFBX?oc=5",
-     "publishedAt": "2026-12-29T21:45:00.000Z"
-    },
-    {
-     "id": "5afea2d85978",
-     "title": "《ニュース2026》急速に進む生成AI 買い物の決め手に、企業利用に差",
-     "source": "繊研新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5TjF4NENIVG9pRHhJOHNiNkg2MUxvVGVQTmJhUlJZLU5Mc3BMSzhuem1Qb05aTEFxbUJKbG1qeElDUmEzUktYcVRSLXpEdw?oc=5",
-     "publishedAt": "2026-12-29T21:30:00.000Z"
-    },
-    {
-     "id": "cf451c82aae6",
-     "title": "生成ＡＩジェミニのコード盗難",
-     "source": "京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0bkZ4VkdoYTlPUGZmODNVd1RMTFlYeUgxSEVYU2xGc2tqMkx5Vjd1U3pFcTh3WEtzbV9xVlFQNGtLTVBpenlHRWhBTENqZnZ3RF9zWWFrZmI?oc=5",
-     "publishedAt": "2026-12-29T21:26:33.000Z"
-    },
-    {
-     "id": "fd9eb236e3af",
-     "title": "OpenAIがArenaチャットボットランキング首位に、Geminiはトークン単価半分で猛追",
-     "source": "BigGo ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IMHdvcVJDODdHdEI3SjZZUzBfdThQQ2tqY1FqVmo5QUc0YmVHVWU3TktraEx5SWF0NHBobEtUa1hGbDF3TklyTTNkU0JGbzROSXk5czc2a01NTTNyTUY4WFR6by1BQUlYLVdaX1lyLTg4c25o?oc=5",
-     "publishedAt": "2026-12-29T19:55:00.000Z"
-    },
-    {
-     "id": "0cde401f4707",
-     "title": "グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出",
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
-     "publishedAt": "2026-12-29T17:31:54.000Z"
-    },
-    {
-     "id": "5041e483887f",
-     "title": "グーグルにハッカー侵入、AIモデル「Gemini」のコード盗む",
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12MzVReV9YZDRqUjFKV1VCYzE0cEsyUWNzcTlBWUlYSnE3dXdHRXQyRFpTRHg0VUtWNUtuMU02R2ZIamF1b0xMa09PWjdldUdGZkFQam1BYWRQem0wYkY0d3U5V3p5amFWQk5QLWpKWkpYUldjaWxj?oc=5",
-     "publishedAt": "2026-12-29T15:52:08.000Z"
-    },
-    {
-     "id": "72dad20e95c2",
-     "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表",
-     "source": "ビジネス+IT",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yaG1WRGljcGR1UElnRi1SczVlNGdSTkNxckRkZlpBOUtVbkFuczMxM21wc0VvNG5NVE95MUxPbXJobUZDb0FjZXBTYmFRYklFeXJN?oc=5",
-     "publishedAt": "2026-12-29T15:45:00.000Z"
-    },
-    {
-     "id": "11aea21de7d1",
-     "title": "オープンAIを追い詰める価格戦略 12億人が使うのになぜ大赤字？ [AIの時代]",
-     "source": "朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVUU5NFNFZW1wSHlmSXUzd3hRc24yUXlvQW0zOFFpajgxdE9mUjJPa2pOTUk1dkVjbzB5dXVXUkhtRVRlaWhnVHpDMTd0V0hnOHFlUS1SYnE5c2FmTURxQjZSSnJoYkU?oc=5",
-     "publishedAt": "2026-12-29T03:00:00.000Z"
-    },
-    {
-     "id": "18929715f4c9",
-     "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る…問われる「どう学ぶか」",
-     "source": "リセマム",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10YXRuX20zbVVzdkRackJrRzZUYm95LVRkOXlUb2VmMjZYSmlzanUwek8wNFdFLTU3QjljUGgzWEs2V3VzYzhXMVNlUjVoMUZDTmJGSHhMUG5sWlFhNGxIcVNNWFpCQQ?oc=5",
-     "publishedAt": "2026-12-29T01:15:03.000Z"
     }
    ]
   },
   {
    "id": "gamedev",
    "name": "ゲーム開発",
-   "updatedAt": "2026-12-30T01:30:34.427Z",
+   "updatedAt": "2026-12-31T01:16:23.114Z",
    "articles": [
     {
-     "id": "0ddf6495b7c6",
-     "title": "【期間限定無料】2027年1月12日までの FAB 無料コンテンツをチェック！",
-     "source": "CGinterest",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52STBkV1BhN2huRFI2bnhTaTAwM1FCUGhOSEVXMTlSMFZvYUxuMzRFQV9FZld4RDJjYjlWdUNrWlBXdDJ5aWF2NXc2OHFEUFpGWUZtOTczWWNTZVNVU0xKdEdrY0g?oc=5",
-     "publishedAt": "2026-12-29T22:23:00.000Z"
-    },
-    {
-     "id": "b20b9ba3cab8",
-     "title": "会話控えめ＆1周15時間！ SRPG『STRANGER SAGA』開発秘話【電撃インディー#1600】",
+     "id": "e7c4c5b633d3",
+     "title": "開発データ消失…からの再構築。王道SRPG『ユートラント戦記』は制作秘話の時点で皆が泣く【電撃インディー#1602】",
      "source": "電撃オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1meUJEd3k5VkotcXNJMGd6NkVGYmdGUFlCQnF0LVEyYnJ3SnhyUnpGd2d1MWJ3YU5rMmg2TXZXdDRPRU42b2N1V01JME10SXB1SHY1b0FvVXhGZw?oc=5",
-     "publishedAt": "2026-12-29T22:00:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWnh0VTBwdmc3LUxnQ2REU2NhLVVWbDBQcFpHaTJnVlZtbEJ2TnVkZTFvOENDSGNVTnRfeTFsRzd5RTMtanB5dVVzeHdCY3RnVVcxa2t2OWNkUQ?oc=5",
+     "publishedAt": "2026-12-30T22:30:00.000Z"
     },
     {
-     "id": "8d44f41d8d74",
-     "title": "CEOが今回は急に、ゲーム制作会社立ち上げたいと言ってきた話｜まりあんヌ",
-     "source": "Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBuNUdJRVl2S1FMMHc3SHBtRVhKM1U5TmVDTERwRUJIQ1I3V2tkNlM4eS1mQVNWUUp5SmZz?oc=5",
-     "publishedAt": "2026-12-29T12:06:17.000Z"
-    },
-    {
-     "id": "c1045f24837c",
-     "title": "『零』『SIREN』が原点。SNSの闇を描くホラー『BrokenLore：UNFOLLOW』の舞台裏【電撃インディー#1599】",
+     "id": "a2cb9599c556",
+     "title": "『メンヘラリウム』開発秘話！ 本業と両立した約1年の軌跡と野望【電撃インディー#1601】",
      "source": "電撃オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42UmNSb1dpMEVja0RxbE9wVFBwbTVmenVzVDRLTlh0RjZGWDQ4WTBPQV96bUNmUXZiR1ItQVZiaDFnUHV3bVBMY2dKRGl0Ml9NSllacklkdERuQQ?oc=5",
-     "publishedAt": "2026-12-29T11:30:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YU1JIMDM1ZzFiSmhucXBXQTNnb2czOTFtQ244U0V1N1NuTjV3UUN2Q0hEbHVZQm5VTEdZQ3J4WGRXUzBtMEExYklJR0xBY3dCUjVBeWZTRUpmdw?oc=5",
+     "publishedAt": "2026-12-30T10:30:00.000Z"
+    },
+    {
+     "id": "40a6e4ebb343",
+     "title": "TripoとHolyMollyの連携で生成した3D素材からゲーム制作が可能に",
+     "source": "remio",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTmlKaEpSUE1NMG9Da0daT0RHTndaeEJ6QTd4LTJWblVNSTdLamtUTzlHeUJ1R2gzRWtTRjdRUVVCNjl2N3l3NkpqMWkwSXNkbEtlM2ZFbHVtdFVXZ0l2S3o1UzJ4azFTOS13bVlVZEY3a1poNTVMOURjYjI4SC02NHZKeERsRUE?oc=5",
+     "publishedAt": "2026-12-30T08:42:42.000Z"
+    },
+    {
+     "id": "081d43d3ad57",
+     "title": "『めっちゃカメレオン』開発者、“新たな対戦ゲーム”開発中！売上本数も2,200万本に、新機種追加も予定",
+     "source": "Game*Spark",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wQTNuRUNUbUhPb1NIMXhHUVpDcURGWlFPTWRWRXhJSlhpaTF6NG9GaFpoWEVVSVFYUEMtUko0REk0dFlLQU1UeHB0cG9iUlFWeGJwZk9nZ2FxTjh2RTVrMXZfaWtfdw?oc=5",
+     "publishedAt": "2026-12-30T08:22:17.000Z"
+    },
+    {
+     "id": "c813576ba499",
+     "title": "年末年始にぴったりなインディーゲーム26選 / ワンコイン前後で数十時間遊べるタイトルも【Nintendo Switch 2】",
+     "source": "ガジェット通信",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16dnpOYk13WFZ6eENGWGd5TXlYTmtYcE1SQVhQdElCY0NVMWl2bWV3SGU3Y0k1b29hREhWX3lYR0d3YWg1WExPYmtjOA?oc=5",
+     "publishedAt": "2026-12-30T08:00:50.000Z"
+    },
+    {
+     "id": "c5db1edbdae3",
+     "title": "ゲーム開発の裏側やクリエイターの想いに迫る――2026年にGamerで掲載したインタビュー記事を振り返る【年末年始企画】",
+     "source": "Gamer",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0YkQ3czBONnB2UVkzSFlIaUh2LXFCX2lBTWhLNWlTQW9qdG0tOF9MV3dLa1F0YmJMT2xsMUVleWVHTzUzcGZLa3lUVnRnUWVVSUtpcw?oc=5",
+     "publishedAt": "2026-12-30T07:35:00.000Z"
+    },
+    {
+     "id": "76d7f7adc0e8",
+     "title": "インディーゲーム開発者EbiEbi氏、ルーレットによって行動を決定するRPG『ONEXZ First and Last』を2027年1月21日にリリース",
+     "source": "gamebiz【ゲームビズ】",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GX3p4dHRHZEN4b0U1bVNfbWpLUnhSdDJwY3NYWi1rYmNZaURBbGZKTFdYaUlMX1JyeWdSOUVHMHJvWHdu?oc=5",
+     "publishedAt": "2026-12-30T05:38:00.000Z"
+    },
+    {
+     "id": "2e74194495b5",
+     "title": "2026年のインディーゲーム，どうだった？ ――作る人，遊ぶ人，その面白さを伝えたい人に届ける，4Gamerのインディー好きによる年末放談",
+     "source": "4Gamer.net",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tdUFabkJCaTZQaE43bUVzdlBJc09HeVBOUkhBMmVta3JBY2s4WEF3NTYwNFZNcUJyc2JlME8zS2h4aktLc2d2VDNGN01JTzJVSHpGTnJkWGF4N2gxcEZYYm14cw?oc=5",
+     "publishedAt": "2026-12-30T03:00:00.000Z"
+    },
+    {
+     "id": "3eea14f7fab1",
+     "title": "未完成のゲームを、見せ合おう。インディーゲームの文化祭「MIxJAM SHIBUYA」が出展者募集",
+     "source": "finders.me",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95dUZacWRDUXpGS1Y1TEtxOXJPaXlyUXU3eklNNHJqRVdiSEcwTzJXSXlLc0szcXNKQ2hoclBQRWZLQ1JHZnI4MTNZdGV5QQ?oc=5",
+     "publishedAt": "2026-12-29T23:14:37.000Z"
     },
     {
      "id": "59651ff0746d",
@@ -187,6 +222,13 @@
      "source": "gamebiz【ゲームビズ】",
      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA0WVJycWVLZWI5bDlUd1dJcTBQUEpZOExrcmJsbFV5MG14MlJLQi1sQWlmeXFaeld0eng5eUIzWTVGVFFk?oc=5",
      "publishedAt": "2026-12-29T02:30:00.000Z"
+    },
+    {
+     "id": "ee26b4020794",
+     "title": "Meta、新デバイス対応のSDK最新バージョンやAIグラス向け開発環境、2D/3Dゲーム制作ツールを発表 ほか | 週刊VRウォッチ",
+     "source": "ThinkIT",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qNEVINmNIeDN4X2V6WFhKekxVZDdQV3BWd3FTYk9KZE84MTJjVFpaY1dlY1gyUzlEVk9IZFZaazdhTDVNMTNMM1ozTQ?oc=5",
+     "publishedAt": "2026-12-29T01:16:05.000Z"
     },
     {
      "id": "55806efd05e3",
@@ -231,13 +273,6 @@
      "publishedAt": "2026-12-28T06:40:00.000Z"
     },
     {
-     "id": "e1ea4179bb4b",
-     "title": "20年かけて培った経験が、AIによって参入障壁ではなくなる―『Elin』開発者が「かなり打撃を受けました」と吐露、変わりゆくゲーム開発への葛藤",
-     "source": "インサイド",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rWE1rM3NwU1VDS0VsVF9Icmk4WjFpTUd1RXpzMnhteHVUQkpRdHpUTUwzTVo5NDRiSmJRNTZYbHhLSUNtSVhxMjRKdEQ0NHp6ZWdQZHZZSEZrTDRrMWVLR0k2TW1HZzY4Z3c?oc=5",
-     "publishedAt": "2026-12-28T06:00:03.000Z"
-    },
-    {
      "id": "27865cd85b27",
      "title": "アニメ映画『我々は宇宙人』の制作会社がゲーム開発に参入 水の恐怖を描くサバイバルホラーゲーム『REACH 1000』発表",
      "source": "Yahoo!ニュース",
@@ -257,314 +292,293 @@
      "source": "CAMPFIRE (キャンプファイヤー)",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfd2g5SER6QTQzM3c0N0t5a0t2cHpWbHhBN242Rnp0b1lPaFZhN19LcjZYaTlqQkcwdXo2VS1aWXNFMEVLYjhCWnpOQlhDSjMyUk1PaEo3d3BjMldHOU14QUpYNEZlWXFGUHUw?oc=5",
      "publishedAt": "2026-12-27T13:08:00.000Z"
-    },
-    {
-     "id": "9766235d5c56",
-     "title": "「WePlay Expo JAPAN 2027」インディーゲーム出展のエントリー受付が開始、締切は2027年1月17日",
-     "source": "IndieGamesJp.dev",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVZ1p3dG8yYzlxcEZGRUhFVnN0MlhlWTNicl9vSjRESmYzRXpha2VvWW9ESjNUTmtGck5HN3JLQTRsX1lRV1Uwcg?oc=5",
-     "publishedAt": "2026-12-26T08:34:04.000Z"
-    },
-    {
-     "id": "8ad0d59c2331",
-     "title": "「1000円以下」で遊べる！2026年話題のインディーゲーム8選 2000万本突破の大ヒット作も… | 概要 | 漫画 | 最新コラム",
-     "source": "ふねぽ",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4td0tFYjBuOXViWlBSaXhGUlJMVktGbHlwZTg5Z3VVYW94cjU4SzBmVGtfVFlRRFlTdmN0NmlmZFpRcmI1ZFZJMHQ1RDlIaXdlZUQ2NUdleUdoUQ?oc=5",
-     "publishedAt": "2026-12-26T07:30:00.000Z"
-    },
-    {
-     "id": "2030f9e99e2f",
-     "title": "Millmol、インディーゲームレーベル「Millmol Games」を設立 既存のXRゲームや体験型コンテンツも展開へ",
-     "source": "PANORA",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhMDVJNUVGcEEtbFNxTHNZcy1oOE1Qd1N3UEdjUjVnc3A3Y3ktOWRfWWRWSURKN0JlcUpRbXB0NWpmdVZpM1pPM0taMnE?oc=5",
-     "publishedAt": "2026-12-26T03:52:50.000Z"
-    },
-    {
-     "id": "bc59792a9808",
-     "title": "Millmol、自社のゲーム制作・運営を担うインディーゲームレーベル「Millmol Games」を設立…第1弾『Catnap Fishing』を発表",
-     "source": "gamebiz【ゲームビズ】",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5leW1SSllXR3FOd1Z4XzdROGZjWmN6ZEE3eTJ3ZG5xZlBXcUNobnFsNDVxVUE3aEp6dGhlSzMybHQ3emdx?oc=5",
-     "publishedAt": "2026-12-26T03:36:00.000Z"
-    },
-    {
-     "id": "2fb37ab42246",
-     "title": "2026年を彩った国産インディーゲーム3選（水本陸矢） - エキスパート",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0lLS0xWWktONzN5UmEya2Z4RUR5Ymc3a0wxN2NsSDJZVnVsZ2Jqc1F5ZFJCS2RSNV9qbmVWUTJiY0lSemRleGpJeWlJZm1rOGZSM0VQa0VzeEwyVTQwT0R0cG8zRUdkVWZhYVk1Z2taVWR0c0YzNTRueW03bmNrZkVmSVZ2eFcw?oc=5",
-     "publishedAt": "2026-12-26T03:01:15.000Z"
     }
    ]
   },
   {
    "id": "badminton",
    "name": "バドミントン",
-   "updatedAt": "2026-12-30T01:30:34.427Z",
+   "updatedAt": "2026-12-31T01:16:23.114Z",
    "articles": [
     {
-     "id": "2c81e846a98a",
-     "title": "バドミントン＝世界3位の山口、高校生にまさかの敗戦（ロイター）",
+     "id": "2a51614812e8",
+     "title": "【バドミントン】志田千陽、全日本開催中に中国で武者修行「沢山学び、日本に戻れるように」（日刊スポーツ）",
      "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lbGItQkdxR3lNT0ttZ25VWW4xaGx3Umg5dWpPR1pCckZ5MDZnOXFYMUlfYkNrNC1IQlNUcG1tNkYySDdIM1lHd2FHdlEyd0t1eDNadkVnZlBjVG1peHdhWGtWeVlKUHlrMmsxMnFocWhsQ2o2aU12V0k4djdYS1U?oc=5",
-     "publishedAt": "2026-12-29T23:48:17.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tci1zQ3FCeVc4cFktQkNUYXRDX1JzcXBoVUZxbmM2NjgyLWs0NHp2MmZUckpDeUY1bVlvaURwVzJRZUJRRTFEMVhheXRGR2dNX292MEliMDRJbTM5OWU5alZnVmJ0S3V1WkVqRnQyMFM1VlBiMGliWGlTU2I1OEE?oc=5",
+     "publishedAt": "2026-12-31T00:55:01.000Z"
     },
     {
-     "id": "542c42088c8d",
-     "title": "【全日本バドミントン】「どんなショットが来てもとにかく足を運んで」17歳の松本紗季が前回女王・山口茜を撃破 決勝戦は“先輩”宮崎友花と対戦へ（日テレNEWS NNN）",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGozbS1LSFF1SmFpTjBtSE9NTWJRRjh6R2s2Tjloc1BCVE5jTFlJX1E0Mm9Zclh3clRvZFNTZk1WaEtVNE1vTGtYaGF6enJUVmI0c080b2hjRGRoSUlUOEZ4QjZBS0J6NUsxOEpnd2I1TjlCM1hkWEk5RVh2alU?oc=5",
-     "publishedAt": "2026-12-29T23:09:51.000Z"
-    },
-    {
-     "id": "7be87f7f4c05",
-     "title": "【バドミントン／全日本総合】2026年度 第80回全日本総合バドミントン選手権大会5日目（本戦準決勝）",
+     "id": "c8380bed7b0e",
+     "title": "【バドミントン／全日本総合】2026年度 第80回全日本総合バドミントン選手権大会最終日（本戦決勝）",
      "source": "スポーツナビ",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oano3X21zWmZkQXlrR2NRRVloZnpvaWQwcl9NdDhCdlAxV0J0LWdKQWctVEFHNk5SVlpGZTl5Q3hINHBHWXc0Z3lfZk1HTUFyUHFiYmdwelpYU0ZzdXB2dkZoTE5NWUF0QmlGY0syX2xHeVU?oc=5",
-     "publishedAt": "2026-12-29T22:50:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMTlctS2lVNXNlN0IxSVYwaTN4VGtqYjFYUWJPbUQ3WWF0dDZXMWNfekF6UEFNYUI4WXVleFkza2dmeGllR1ZWTlJubW9XY2dDcnVYV0hKbzBlZTVNaV85SFBVUF80RzBhbXBBZjRFbWg?oc=5",
+     "publishedAt": "2026-12-30T22:30:00.000Z"
     },
     {
-     "id": "943e78172387",
-     "title": "バドミントン全日本選手権＞女子シングルス準決勝で松本（右）は山口に勝利し目頭を押さえながらコートを後にする（撮影・篠原 正樹）",
-     "source": "スポニチ Sponichi Annex",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWsxcUJocFZHRXdhM1A1RzI2ZWdlZE8tMjZJVEJYZm9qc2lvVDRjMWxNZGpYMDVYM3JxcV91cGpTWDBLU3UzcWRUcTVGa0xZVzR3YklpOGgyS0lwX3pBRXB5aHRiNk4tNW5vVlV6bWdqbEdVWEY1VFg5NnlXQmZVZGJkZnhuVnFrSXZSdg?oc=5",
-     "publishedAt": "2026-12-29T22:05:59.000Z"
-    },
-    {
-     "id": "e1cde4ff0d10",
-     "title": "【全日本バドミントン】“15点”新ルール後初の王者は誰の手に 全カード出そろう 女子シングルスは17歳・松本紗季が前回王者・山口茜下し決勝は宮崎友花（日テレNEWS NNN）",
+     "id": "53263b1aa51f",
+     "title": "【バドミントン全日本総合】宮崎友花、2年ぶり優勝 高校後輩・松本の棄権をおもんぱかる（スポニチアネックス）",
      "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tblVqNWtTTVRVSGxOUU9iekxkWE1xRnY1TGg0YnhqRWh3X2FsQzVQOUg0YlBicXZBUjdsZWlQVVN1TGsxaW9ZcHNoZ1NwT0dvSHhub2tLaW15RmRJQ2VnZFNVc0pPalliVF9jVEtZZjRYLTdjaE1haVl4TEhPbUU?oc=5",
-     "publishedAt": "2026-12-29T21:33:47.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kaXpqVHU4dldBTDdwUEVnUFc5bUl5cFZZVEFBdWdfdldvWnk1TzAwYndPNXZrUERkVHdHQlBBSHFuSzRYRkRDX1BiWnoyNERHNjUzLU5yWHYxd1VGU1dPYlRIUDVRbDBmOXVKVjhJSkwydGVIX3dRWGRaZjVPdVU?oc=5",
+     "publishedAt": "2026-12-30T20:29:00.000Z"
+    },
+    {
+     "id": "b198ab3dbb26",
+     "title": "【バドミントン全日本総合】17歳松本紗季 無念の負傷棄権で高校生Vならず 車いすに乗って会場を後に（スポニチアネックス）",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BYWhOUVVBdEVVWThtcjNGSnBndzdkLXV3Y0g0RTh1WFQzUVU1V2NKQWY1cE1WWmVBakI0bk9TQXI0ZFg5Q3JUd2lKOWhFd1hCTlVlS3FDSndTcENsVzBoSTRSVDJ3QmpuLTBtd1ozMzB1clJSV3pBODkzOGZqMFU?oc=5",
+     "publishedAt": "2026-12-30T20:28:00.000Z"
+    },
+    {
+     "id": "931e92ea8d1b",
+     "title": "＜バドミントン全日本選手権＞混合ダブルス決勝でプレーする渡辺・田口組 （撮影・田中和也）",
+     "source": "スポニチ Sponichi Annex",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlpmY2EwTXVsN1l0d252NWxXaTFELVZGcFRIakRncnR5V1gwUTZybmhnNGpQZ1pZeWk3b2FheGFlZmdCUDVuR0ItMWFOYzd2OXIxb3VqOXNWRzZXT1k1X0VlMmpoSThTMHk0UV9zVlQ4RmxTS25hX2hKdVMxZElsaF9HbG1wTURaclJ2ZQ?oc=5",
+     "publishedAt": "2026-12-30T20:23:02.000Z"
+    },
+    {
+     "id": "b31d497fc96b",
+     "title": "女子単宮崎２度目優勝 バドミントン全日本総合選手権",
+     "source": "福井新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBULVVGTk9hcXA5QVlfY3FrNDNiVVBzRlptbFFGNlBjM1NkTl9YR3dyXzZ2TnM2aFJiV2ViclFsdW0xZ2NVMkFRNFRxUUhZR2VrXzdJWWRtb3NPZWhyQVE?oc=5",
+     "publishedAt": "2026-12-30T20:00:00.000Z"
+    },
+    {
+     "id": "f0b9911a4e8d",
+     "title": "宮崎、２年ぶりＶ 松本は負傷棄権 バドミントン・全日本総合選手権 ３０日",
+     "source": "朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqajdvaFRTcy1LSFIwU01HNkgyamhsZ3hnbmVUMFBrWW5uYWZYbDlFREVNTk9XNy14R09KNUNKUHF3dW9JbXpwWkFlLWhiTm5MaFFBdm5MbjJDZHpj?oc=5",
+     "publishedAt": "2026-12-30T20:00:00.000Z"
+    },
+    {
+     "id": "6adad5a9dbbc",
+     "title": "バドミントン全日本選手権＞女子シングルス決勝で左足を負傷した松本。右は心配そうに見つめる宮崎 （撮影・田中和也）",
+     "source": "スポニチ Sponichi Annex",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG5xTmlickVxcE1YMHV4cVhtTDE1UFNISTd6WlFoU2ZFNjg0N1hiUmFtYURVb29YVkNSMTlWZ1JJT3ExN1FkYVVyMGhvNUhMZHR6YU8wZ2NFQTN0SGR0dmFMSm9FMGJXTWdUbDRLZkZVT0ozWDVoM1BWN0h1MFBSVHdlYjB2UWR1OUs5Wg?oc=5",
+     "publishedAt": "2026-12-30T16:17:59.000Z"
     },
     {
      "id": "dc224769938c",
      "title": "【全日本総合2026】種目別レポート＆結果　一覧",
      "source": "バドミントン スピリット",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5U0pyRF9CbmhORTlLd2N1c0JxNDVGODdOTHVrS0Zaa1RDdTFFTlJSSC0xODZlN2Z6WDk3M2ZIM00zcTNiTmxZRlgzbVZyc0ZiQ2tjTkUtTTU0cVln0gFkQVVfeXFMTW9vSVdNZF9wM3dDTmlnMWd2QXZjMjdQTkpTY2hJTVZSSGVGdkw0Zm0wWG9LaWR4UjFGSVZtTmhicHd0Umc5QnJqcDBqU09pTlJnX213YzAyWFEtYk1FMVU2R0xvZw?oc=5",
-     "publishedAt": "2026-12-29T20:23:21.000Z"
+     "publishedAt": "2026-12-30T15:57:07.000Z"
     },
     {
-     "id": "3430284b1600",
-     "title": "山口 逆転負け３位 全日本総合バドミントン 高校生の勢いに屈する",
+     "id": "266fef1df66c",
+     "title": "女子は宮崎友花が2度目の優勝、対戦の松本紗季は負傷棄権 バドミントン全日本総合選手権最終日",
      "source": "中日新聞Web",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vX1NSd3FNNFlNc3JPV3NIMllyTUh1cWkya3htWjljZG43Y3hGRGlGNGdONzlNZkJJVHpIa0d5OFo1UFJESDBVRG5Cend3dEZiMGozag?oc=5",
-     "publishedAt": "2026-12-29T20:05:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FVjN6MTRHUW5MVTJTcTRFbHZIWWMzUkV4Sk96QnZkTHdiTVluNWdZX0lKbk1Fb21neHFfYnZ0dFIyNlBjdXlCc3QzQnNDR2xzTkpMWg?oc=5",
+     "publishedAt": "2026-12-30T10:53:08.000Z"
     },
     {
-     "id": "8a97a12ec58a",
-     "title": "高３松本、山口破る 女子単 バドミントン・全日本総合選手権 ２９日",
-     "source": "朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBELWkwR2pPelgtdE8zNUFzbG9uV1MzZHNndVdQNXduRGY0ZDR4ZVpiV0FEb0hiUTNHeFZON25GUHljYTgzOWh5RUNNQ3ExWHlrOXVpY1plcF9nY195?oc=5",
-     "publishedAt": "2026-12-29T20:00:00.000Z"
+     "id": "8f500e8e44c8",
+     "title": "【バドミントン】田口真彩がロス五輪へ混合ダブルス集中を表明「後悔ないように」渡辺勇大とペア",
+     "source": "日刊スポーツ",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWhRRlJONXZWTmRnYlV0YjZnYXF1eXFGcUFkQW93X19GcW9YLU54NzBiZkgzZUFNTS1TQUMzQkRhLUFqVXliQk1CT1hIY29pM0xhYzJnS3JuNHFnTUhoN2pKRGc5ams4RFdKR2drQVloMXNiWkZpR3RzamVLTDdYeHVsamNPN0s0dXFYVA?oc=5",
+     "publishedAt": "2026-12-30T10:49:00.000Z"
     },
     {
-     "id": "191f8389aba9",
-     "title": "山口から金星 １７歳松本、快進撃 バドミントン 全日本総合選手権",
-     "source": "福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4za3VIQUFDaGZaSmpIaWt3eERJMGVMTXV5ejQwNkgzZXJORy03QlJqVHhVU2JwQWUyOTRJSFlrNXVXVWtRaWl2SjRYV0xwZkNZRUpnOENGOHlZUlBNRnc?oc=5",
-     "publishedAt": "2026-12-29T20:00:00.000Z"
+     "id": "f8fb06aca10c",
+     "title": "混合ダブルス、田口が成長を証明 全日本総合バドミントン選手権",
+     "source": "中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93NXcyNXh6WmFOU0hNWlJwOTVCeWh3OFJYVlFPNEV4NkNCWWJlZWtqMDZ3cjRtNHNueVNhc0ZIbi1SZUhxMWFoQ2Qxb2I1NTlnNkxjSUlWNi02Zw?oc=5",
+     "publishedAt": "2026-12-30T09:51:14.000Z"
     },
     {
-     "id": "a7a58aef25de",
-     "title": "山口、連覇逃し３位 終盤カウンター失点 「１５点制」戸惑いも バドミントン 全日本総合選手権",
-     "source": "福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ycGlIMFhoNWFyaGNkRFRXY0VXX1B6MEQ1d1lsWS13SlFXZEhzbFlKcjVpVzZxWllrT0N3a3piT2ZPaU5lZkV2MmdrZzduX3BoWGZZUTFYcEFvbEtadXc?oc=5",
-     "publishedAt": "2026-12-29T20:00:00.000Z"
+     "id": "6a4b442c6fcd",
+     "title": "「フクマツ」初の栄冠 女子ダブルス 全日本総合バドミントン選手権",
+     "source": "熊本日日新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCQ05aUTh4aUJPUDZqZEptQU4teFhrVHNKaERROHNSazIxY1FuT1haZzc1RlhZWG45NE52Z1JxVlRBT2xLZzVLQUc1R1VwS1U?oc=5",
+     "publishedAt": "2026-12-30T09:37:04.000Z"
     },
     {
-     "id": "a8ecf880cebb",
-     "title": "バドミントン全日本総合選手権 山口茜が高校生に敗れる波乱",
-     "source": "NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YbndQQkhFSVBlREhBRFhNVVdNaURnN1c4Y3oyV0RMTFp5a1lrR05MNTRXX2w5bTAyTkI4Q2dleFhpWG1DTVlVSDNzUGJzaXhUNHZaOFVKX19LTGVtZ0dj?oc=5",
-     "publishedAt": "2026-12-29T07:45:00.000Z"
+     "id": "83c239163f2f",
+     "title": "全日本総合バドミントン選手権決勝・女子ダブルス＞福島（岐阜Bluvic、坂本中出）ペア、7連続得点で主導権 際どいシャトル、次々見極め",
+     "source": "熊本日日新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IcHlQM3NTMmdGYlRXb29ZV3Mwdk9fYkM5eXU3TjdLeG1zNDhXWnd0Y0hFOXQzVzh3eXRwaDBybkVUX0UtZ0lqazd1SDJPUzg?oc=5",
+     "publishedAt": "2026-12-30T09:31:40.000Z"
     },
     {
-     "id": "18cb13723a22",
-     "title": "【12月30日】全日本バドミントン2026決勝の地上波テレビ中継・ネット配信予定｜無料視聴方法は？",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWGxvQi1USF96bTZWWFU1ZjFnZWdHYmtJdUdoYWxvVVhndzJGc3BWV3h0b3dQWWpWbEtRcW04SlFZTWhlclFsR1Z4Q0F2bS1jQ3k2eE5yMVVmRmdKd0d2c0FUekxXSFY1TzN3ZEsycVFmSHE4UFlOdEdhNUpsZWlzUUs2elJVY3ZHRWoxSlpPSUQ5NGN5ckI3WGctWXMwVTlveVRkVlJhdjlnZW9vY1BaLWdOUmpBV290ZXl1TDVxYnhXZEdxbENQeXpn?oc=5",
-     "publishedAt": "2026-12-29T06:34:40.000Z"
+     "id": "0b9c04253bc5",
+     "title": "【バドミントン】藤原、有江・石井叶組ともにベスト８に終わる／全日本総合選手権 – 明大スポーツ新聞部",
+     "source": "明治大学体育会競走部",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9vWXZsdlp3NXBzdmNDQTlCMUZfRTVXeWF1QzRycmtHbFNONVNCd2ltMzR2X1BhekdhS2pEODdLbmR6dm96YVE?oc=5",
+     "publishedAt": "2026-12-30T08:45:29.000Z"
     },
     {
-     "id": "b4394cf03cea",
-     "title": "全日本バドミントン決勝はいつ？試合日程・対戦カード・中継予定｜全日本総合選手権2026",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUV9YU0dTV2k0VVhIdjFSVnNLdTVkcW50X3RvenVxWkpFTVlnVTBvRmVlZGxoNUgyeGEyYlFEcmxBcDJ3RG5BSUwtSW00UG1UdkhPcDhCVzRwbnoxdWVyZDRwR3lINWw3Mm9yMm16T1JuMWI3VUVkSWJGdDdVUXpGam9ISjNSZ3kwRi1wMEs5Uk43d1lTUHJGRWNLSUZJVzlxVndWZGJDSkt5X1gyVnV0blpaWXBXMG9mYjUtRVVCbzVCNGNGNUl0UQ?oc=5",
-     "publishedAt": "2026-12-29T05:43:52.000Z"
+     "id": "2998df70f9cc",
+     "title": "【バドミントン】柳井商工高・竹光唯至監督「最後までさせてあげたかった」棄権の松本紗季に涙（日刊スポーツ）",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50Z21OY1VMdDA3VzBjZmdHSXZsS0xSWmlKUmRzT1piNmZwMkN6eFBJQ0FNd0Q1UXRGc2pETGJkdHNxd2NMOWJoT3FEeFpqcVk3aDh0ZEZjNzBoT3VtUUJYOVQ2Y1pRNGFTel8yeEJqRG5oTXlkUEZxSTJlYzJPaFU?oc=5",
+     "publishedAt": "2026-12-30T07:49:29.000Z"
+    },
+    {
+     "id": "55eef3682add",
+     "title": "【バドミントン】“15点制”で変化する試合展開 国際大会でも早速実施へ 2年ぶりV宮崎友花は「点差が開かない分、落ち着きない状態で続いてしまう」頭と身体「疲れにつながる」（2026年12月29日掲載）",
+     "source": "日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wLXFPTnFDeGpvRXZRT21oSlZMMXNWUmR0Q1czTkRzeVhHYnhqU1RqcGo1czBIQmNJYVBWUDM3R0JrYVFhNkZlcjBjOWR6SG1DVHF3MjNnN1JTMXBBQTRlZmgyaFAzYXhEUEdZckdTczI5RnhYV1l1SHdBWQ?oc=5",
+     "publishedAt": "2026-12-30T07:45:00.000Z"
+    },
+    {
+     "id": "92b1adb66c67",
+     "title": "【全日本バドミントン】女子シングルスは宮崎友花、2年ぶり2度目の優勝 棄権幕切れも試合を終始支配 準々決勝・準決勝では逆転勝ち 強さ発揮した今大会（2026年12月29日掲載）",
+     "source": "日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IdFhZbnFrRFBoVU9ScGlZRHNpazJ1c2RmMGFYOWJWR3ZiaVJDN2RVUHpJZjJ4cUpsVVdqY1FKSlQ4UzBYYXh5YnAzYjZJQ1U1U1Y0UGVjOWRUNG53UU9LT3pVRVlWZzBnWlZUbk5rWFdaMTRsUXFxN1JTSQ?oc=5",
+     "publishedAt": "2026-12-30T04:00:05.000Z"
+    },
+    {
+     "id": "a9a4e7c7611a",
+     "title": "【全日本バドミントン】決勝まさかの幕切れ 宮崎友花が相手のアクシデント棄権で優勝 言葉絞り出し「複雑な気持ち。素直に喜べない気持ちがあります」＜女子シングルス＞（2026年12月29日掲載）",
+     "source": "日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EX01wbzVUN3AwT2tBNVhDeWRmV3BfS05VUDRHZXNSODVteENvWHlWZ3M5bldaYVNBY3dBLXNrc0xsOEh2LW1EenU4eG03elJLM3B6RXpMYkhIZF9CVDJoaFlJUDFJZlBCdDNtS3EwUUJaMnM4STk4TFdCQQ?oc=5",
+     "publishedAt": "2026-12-30T02:42:04.000Z"
     },
     {
      "id": "a2654c63fc45",
-     "title": "【全日本バドミントン】決勝カードは“フクマツ”福島/松本VS髙橋/中出 共に逆転勝利で決勝進出つかむ",
+     "title": "【全日本バドミントン】決勝カードは“フクマツ”福島/松本VS髙橋/中出 共に逆転勝利で決勝進出つかむ （2026年12月28日掲載）",
      "source": "日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zU25GQzRWUFpmMGJPdHFGenlWckhaSk9DVXljbDIxbURMVV9Sb2pITEo1WlJiS1Bsa194VHdSODRkXzlsaGdOdW54M0o2UFpuLTA3aFhXUXVzakZndTFrZS1hVUVScEl3d21xUklZVGluZGE5UGZ3Vllybw?oc=5",
      "publishedAt": "2026-12-29T04:54:03.000Z"
-    },
-    {
-     "id": "0f7a3663f730",
-     "title": "山口茜から大金星17歳・松本紗季 逆転勝利で決勝進出 高校3年生・総体や選抜、ドイツジュニアで実績 今大会、予選から5戦連続ストレート勝ちと好調【全日本バドミントン】",
-     "source": "日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tXzZfcjgzMWxqSk5hTEU3empCN2lsb0ZTRGh2aHFDRjJISzVidE9YSFMwS1NpaTJDM2M3anduU3dTUWtld0l1MHR1Z092b0QyYldURVlWcUV6ektNdGhFdDJtbHN0X3pPRmt6SVc5Si1vYUlEaGVCbFg3cw?oc=5",
-     "publishedAt": "2026-12-29T03:59:03.000Z"
-    },
-    {
-     "id": "fc34f4471557",
-     "title": "【全日本バドミントン】決勝は宮崎友花VS松本紗季の“先輩後輩対決” 2連覇狙った山口茜は準決勝敗退",
-     "source": "日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VMl9PNThjUkdTRnFJRVVGM1BvNUIxeUdCa3dxM25rSzlMTExyWkoxUXg5MkFDN01MUDFLbHg2VWs0WjNLbDNwN3V5d1l2QWRWSzBXeWZ1TXE5Ql9SZ3JxMFBzUTFvRzBlZmhuS1labGNxQWZNci0xUVRTdw?oc=5",
-     "publishedAt": "2026-12-29T03:06:03.000Z"
-    },
-    {
-     "id": "d13e99ad7d6a",
-     "title": "全日本バドミントン準決勝、山口茜が17歳の新鋭とフルゲームにもつれる激戦 ファイナルも終盤までシーソーゲーム",
-     "source": "福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oSUNRN05oQllfeEpaQUhLb21XaFVlcHNpZThtazNSNjFtTjhETWZMNUZsbHVRWWpxZnV0eG5sM3BsdG1QaUpMNFhpRjhwUXZDMjFOdzFreFNpUGU4SEE?oc=5",
-     "publishedAt": "2026-12-29T02:46:00.000Z"
-    },
-    {
-     "id": "ac490d604230",
-     "title": "【バドミントン】１７歳・松本紗季が平成以降５人目の高校生Ｖ王手 準決勝で女王・山口茜に逆転勝ち「勝てると思っていなかった」予選からの快進撃に会場騒然…全日本総合（スポーツ報知）",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02Zk1KM0c3TzhrSlRJYlJVV0kwRkE5N1RZTTRfcl9TQlp4azlrMWF5VzhBWEN3U0ZJQ2UzaVBRa3hWOG9RdmNzZWo4a20tU3dyaTg1M1ZXQktvbjc2T1JMWnZsaDNiQmI0aV9rVDgwaC1nLW1tNjVIeW1fX21mdE0?oc=5",
-     "publishedAt": "2026-12-29T02:40:01.000Z"
-    },
-    {
-     "id": "d52b383b3e0d",
-     "title": "【全日本バドミントン】混合ダブルス4強出そろう 田口真彩＆渡辺勇大ペアがゲームポイント取られてから大逆転",
-     "source": "日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YRFZkc3pCLXBKY0ZDWHU0aFB5ZWtMQXFxVklrZUlwT212OE5ZTUtmemdlcFlPdzZwQVVDS3phYzQ4QVZSeGRpV1ctZVQzZWprZy1iMHY0X25wcWZIb2pISTd3WnAwSV9saF80bTVqVi0yYnNCdzBKcXpMSQ?oc=5",
-     "publishedAt": "2026-12-28T21:15:00.000Z"
-    },
-    {
-     "id": "b1361c3f5c2b",
-     "title": "【バドミントン/小学生】第35回全国小学生バドミントン選手権大会（12/23～27）結果",
-     "source": "スポーツナビ",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWjNOZE9kTU9LTjg3TVVyTl9ka0Q4Yi01ejN3UHlMOU1BR1Y1MXZCQlRSUXZTVlVEYnNSQXhXSVQzSTRrTUNuNDhub1JvMXdqOHAzSTZyR0dfOWdWM0xDTGdGd3NQZ3ZlVzZkLW1YeTQ?oc=5",
-     "publishedAt": "2026-12-28T04:30:00.000Z"
     }
    ]
   },
   {
    "id": "pokemon",
    "name": "ポケモン",
-   "updatedAt": "2026-12-30T01:30:34.427Z",
+   "updatedAt": "2026-12-31T01:16:23.114Z",
    "articles": [
     {
-     "id": "e4de839063c4",
-     "title": "大晦日は夜ふかし、三が日は寝正月… ポケモンスリープが明かした年末年始の睡眠事情",
-     "source": "AdverTimes.（アドタイ） by 宣伝会議",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JR0x0bGRFQjllUERHUFhGc203Skx0MlgxN3ItTlZwaFdqcTZfcVRLeU04TkdOTm13VVp5eWdzc2ltcGVMaTUtRmc3Y3B5aG9ITXE4bzFKbWRSbGc1NXZJ?oc=5",
-     "publishedAt": "2026-12-30T01:03:37.000Z"
-    },
-    {
-     "id": "98a82822a53e",
-     "title": "『ポケモン』ほのお、こおりタイプたちの「保冷保温バッグ」が当たる！ポケモンヌードルから応募できる抽選キャンペーン開催中",
+     "id": "450e823dc2aa",
+     "title": "しまむら2027年初売り「福袋」は絶対欲しい！「ポケモン」や「ディズニー」、「スターウォーズ」グローグーなどアパレル数点入りバッグ（インサイド）",
      "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51cGdTMmNVS3VOY2Fmd0w4bUo3Rkw4OFhKRVhCSURIWVJMelc4YVAyWG10RE9VdENKMExMOXhueVREczNmV3RXN1pGOUhwWFZocnBhR1R2VjNQb1BQX3ZJT2pUclBZcm5lREdnc2hNaERELUtaVVlFTUFrTjJnQUE?oc=5",
-     "publishedAt": "2026-12-30T01:00:04.000Z"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wMDNYZ1kxa3JmbGFvOTlObEItYVJyY1VDdHVUbUJxZ1E3YmFJMm9mdWEyZDJoSFprNlZ4OUtvSTVYam9ZM2NoTFU1VkVKWElZQnExd0MzODVSQUtxZmJQU2pHUG9Na3dsdHVpal8wclhjSTFMQzdUUFZPcFBkakE?oc=5",
+     "publishedAt": "2026-12-30T23:49:08.000Z"
     },
     {
-     "id": "1fa575c49277",
-     "title": "画像5 / 105＞スタバとポケモンのコラボ「ピカチュウ ハニークリーム ラテ」と、全41グッズが9月30日から登場！詳細をチェック",
+     "id": "d498cb8c89da",
+     "title": "ユーハイム×ポケモンの2027年バレンタイン！ピチュー・ピカチュウ・ライチュウが彩る全9種が登場",
      "source": "ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KTV9JMU16WXMwcVFaOFdtZUw2cngzRDNhWjBhNzQ0TVJrWDNQT2NUYnRfSTNHT2k3WERETmJEUEp0WjFRbEVFejZ4LTA1T1NjbVF6SkpCck9yZkcxcWpwcTBSa09WM2VTOU1yZWZR?oc=5",
-     "publishedAt": "2026-12-30T00:47:07.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ydTFZMjBiaGtPLUhPakFoYmFfX0dmVFpOM0lWR3JockN6V3lsdlJtMGZadkdaMFkxVl9EbmRDTEl1VEZ2TUIzQmlRN0lTbUxaTFozVlV30gFbQVVfeXFMUFhnOWVLZjNaNjdTcDU4TXdaZlNGbkdYQUozazMxWHk2YU53b29VRDBKUEtlSk9Pb3VWTGpnUUxjRGRvcmFDVWs5cnkyQmY5Vy1zUk93MjdrYzhUMA?oc=5",
+     "publishedAt": "2026-12-30T23:39:29.000Z"
     },
     {
-     "id": "73ebabf0559d",
-     "title": "忘れずに入力を！『ポケモンZA』色違いのイベルタルをもらえる「あいことば」が公開中、「色違いのゼルネアス」も配布",
-     "source": "インサイド",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXNmJvU3I2d0N5TlpHVnZqaXpZSHZ0S3hXazczOFZTVmp6TFFYVnlfUzRTRURFSzlUN0RfdFBtWFFXYVJCMkx2X2lhcC1SUzlITUZlamxBTjZrOEM0M1lnVXlrb3BjTkpRTHc?oc=5",
-     "publishedAt": "2026-12-30T00:10:03.000Z"
+     "id": "9943458ab3b8",
+     "title": "『めっちゃカメレオン』は、「今年を象徴するゲーム」 ゲームサイト編集長に聞く2026年の話題作とゲーム業界（日テレNEWS NNN）",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzhWWGl0N3RhcG0yU25kY1l6X1FFNU9VZjFuRDFveFd3aVZqNWRTUHBzV1pROUFJOUVHWnBPcVpNcEpLM05ZMEJjWTdoMlRXRHVKbmJPWVhma0dNSm80NkxPUEk2dV9vOTZoRGZoY1JPaWhxY1JwNnUwcU9UWGNSdElqMEhCZ2U5?oc=5",
+     "publishedAt": "2026-12-30T23:05:39.000Z"
     },
     {
-     "id": "77e691a4581b",
-     "title": "『紅白』にVIVANTコンビとポケモン、NHKの“開き直り”戦略",
-     "source": "現代ビジネス",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ha0N3dkRBaDV4MEdudVo1a0VtTzI4aGZQM25lLTNHY1pSZ21veWdVYTJuMjdmc3hLWnA0Y09zVmlXRHN1eTVZamNXWU5iTEU?oc=5",
-     "publishedAt": "2026-12-29T21:06:25.000Z"
+     "id": "3e53371abae4",
+     "title": "ポケモンレンジャーと蒼海の王子 マナフィ【無料ビデオ1週間】",
+     "source": "ABEMA",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZT0dnOVJGYXkzdUFPYzRuNDBIdUlaVnF2VkI2Y0xxV2c0NTA5d3dyMlliWlhKTlJQUzhOczdGT1JzYzhTSGg2TnM5Ujl6UUxCWW5JT1NkSlNoUnhTeDNMSzQ4LUtrTWs?oc=5",
+     "publishedAt": "2026-12-30T22:57:33.000Z"
     },
     {
-     "id": "689aa8519c0d",
-     "title": "79歳・大和田伸也、大量のポケモンぬいに囲まれた“幸せ全開”クリスマスショット公開「素敵なクリスマス会!!」「とっても幸せそう」",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMmM4bWxlSF81d09RcHNoWlhSWU9QSTc1M09kWkpBeTRRbDdGd3FBb0k5cTNpWHFRaDItYlNuak5vakU2T0VNNjlwZElnYVpYSWFwbVZWZ3lUQkJaWUxEX3QtbDI0QWo4?oc=5",
-     "publishedAt": "2026-12-29T20:54:55.000Z"
-    },
-    {
-     "id": "38f93eba96d0",
-     "title": "【ポケカ】楽園ドラゴーナの当たりランキング/買取相場情報/封入率/予約抽選/値段まとめ",
+     "id": "5977a56a893b",
+     "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/30更新】",
      "source": "SNKRDUNK",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFSUlQWUg2MUhjNjJBaEpVVVRUM0ctTVdkamUtbmM0bXFFZkVZNFVQSW02ZVQ5S3U5X3J6anNSQXAtNDBLTi01N1pCOVQ?oc=5",
-     "publishedAt": "2026-12-29T20:46:46.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWnFNcTVjUjg5WmlqZ29zcTVDZWNVa2dRTzZJRlh0NFFjN0U2RWFkVi1WV2pGSFIwV2ZqUkFzUE95Y19udnViaW1kNV8?oc=5",
+     "publishedAt": "2026-12-30T22:53:45.000Z"
     },
     {
-     "id": "b81b5e6003b6",
-     "title": "『ポケモン』イイネイヌ、マシマシラ、キチキギスと遭遇 第152話あらすじ＆場面カット解禁",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KekMxNDdudC1pOXZoMjhGc1BWZ0lmZ3pNN1kzZ2FyOFh5bDE4Z1V1b1NJX3dCTXVOeWVtVW9TOXhxM3lEWVF2Z19kWGdtQmxucjY3VHRPbVVfMWQtOG9OTVFMTmJ5cHYtMmltc0htaw?oc=5",
-     "publishedAt": "2026-12-29T19:31:25.000Z"
-    },
-    {
-     "id": "a5b34ebe27e5",
-     "title": "【ぽこあポケモン】DLC追加生息地図鑑一覧【ぽこポケ】",
-     "source": "GameWith",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40ODU5VkhYczhDZGRvWllySVVzUXJIVG1BMWNEQjljMXZOcVByaVRUdmVzV1RZbGl3SUlEdkxZNXFpSGQ5ZU95SGI1dFdzdkVa?oc=5",
-     "publishedAt": "2026-12-29T19:09:10.000Z"
-    },
-    {
-     "id": "f7a08261f384",
-     "title": "【ぽこあポケモン】DLC追加クラフトレシピ一覧【ぽこポケ】",
-     "source": "GameWith",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNVE2dDFpY0FSTjNPTm84b083RWFGYjJ4anhCWUdmbEhmTDV3NzFUeFRUTjJWSk42MFdGTDNhUzdjSFFSS0RvMWZ5V05mczdJ?oc=5",
-     "publishedAt": "2026-12-29T18:53:23.000Z"
-    },
-    {
-     "id": "50bda822cf8a",
-     "title": "ポケモンGO『新プロジェクトX』登場で25日放送 孤独な少年時代をゲームで救われた開発者がいた",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rcjNtZUk3cmtOZkxPS2NsVTRWcVNnbG1WbGc0d2RudFJNbzh1NUFVYW5HNzZjZ3Z2M1lDb0U2d3duSWtST3dHWS1kMEYtd0E3LXJhY1hsMFI3dFdsSER1UXQzTjFhYVl6WTZKaXhOcw?oc=5",
-     "publishedAt": "2026-12-29T16:27:29.000Z"
-    },
-    {
-     "id": "a3fde6d509b9",
-     "title": "【ぽこあポケモン】水中に連れていけるポケモン一覧【ぽこポケ】",
-     "source": "GameWith",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XMk9PODNFbkxRWk02YnJ2bW5TWFUyX0dZb3ZKQWNIeWF5b0dXX092M21fRzUtbFdSR0NQUUpvUVZ3c0dCbW03ZE9PQnVvcHZV?oc=5",
-     "publishedAt": "2026-12-29T15:02:18.000Z"
-    },
-    {
-     "id": "0a2acc7c41c8",
-     "title": "【ぽこあポケモン】DLCで追加された服・ファッション一覧【ぽこポケ】",
-     "source": "GameWith",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hbWc0RFJBcWlRRFh4cld6SjN3Z3BCRGhQeXhDcXJlaHoyRGxvZDJ0WS0zRmZUVVR6dzZ4dklpc2p1LUcxZkNLLXVkZzd2Wkly?oc=5",
-     "publishedAt": "2026-12-29T13:28:18.000Z"
-    },
-    {
-     "id": "f73cf95dcd6c",
-     "title": "３０周年の「ポケモンカードゲーム」が世代を超えて愛される理由",
-     "source": "佐賀新聞",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuYjF1cVc3S2trbDU5aS03cXFFdTBOeWZOV1VDMi1aeV9xLVJBMVg1RXY5NFFzU2tya3NkS0J1UVdmcVFXRHU0ZG5YUnlwNTBObE1POGtGejB1UGtQRkE?oc=5",
-     "publishedAt": "2026-12-29T08:54:12.000Z"
-    },
-    {
-     "id": "52334d15e80b",
-     "title": "ポケモン×工芸展 広島県立美術館 ２０人の逸品１００点並ぶ",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qZ2VxMXhEdHRIVHdWeS1hdkpscWNyQm14RktNX0gwb2FTSUFYMmxlVjllc1RYTzZlOEQ4Z2c4VkJCZEFzVm91YjJVVUJwZUk0Smc?oc=5",
-     "publishedAt": "2026-12-29T08:23:14.000Z"
-    },
-    {
-     "id": "5c8f48dfd8c7",
-     "title": "想像以上のスケールとポケモン数！ポケモン“第1世代”が体験した『ポケパーク カントー』の圧倒的没入感と見どころ",
+     "id": "bdc5966adc9e",
+     "title": "画像14 / 42＞想像以上のスケールとポケモン数！ポケモン“第1世代”が体験した『ポケパーク カントー』の圧倒的没入感と見どころ",
      "source": "ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RVDB1NTF0elVhRGdBQml4ODRodWo4NHdnRi1MTnhHOHN5UE85REpVRmFJNjJDVk5OS3IzLXZzUXRzdXB3U0JYNXpUZl83VXd6QlVnUXVR0gFbQVVfeXFMTWZ2MGxsZWhiUjBaS2NGNmx6T3pmVmtYOUNwSDBzMDcycTNvNk5XWlpjYlhQdFRmYWNHQmxtX2hkOXhXVWloeEVNZ2xBbndjTFdfMWdiZGpSTjVYYw?oc=5",
-     "publishedAt": "2026-12-29T07:33:00.000Z"
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwTWJ4d1hvZVU1OHA1eHl5V0dzYmZMbl9qbXZXSFFUVTlKOTIzaTZEWXNjd2pfTElFN2ViY3NoZk9NemxUcmRLRXlHWDB6dEFXeG9mZmpIbEIzNGtSX2xCeU51OVhBaFdMMVd2Ym9n?oc=5",
+     "publishedAt": "2026-12-30T22:49:20.000Z"
     },
     {
-     "id": "46e89165e5d9",
-     "title": "ポケモンと記念撮影、忍者のステージも！ 親子で三重を満喫できる入場無料イベントが東京・丸の内で開催【編集部の「これ、気になる！」 Vol.219】",
-     "source": "ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGxXRUx0ZTV5T1VPU095a2ZHUFNHVjIxdGFHQURyVnFGSkdYa3U5VUduUE5NY2pMaUJoUjhnQ084NHQwUVFuV21SQ2hzeEZSVDktdE5xZ1ZkdlNVUGxFZTBfNzBJa08wd1NRQ2tSMWNXQlpmQWxtX1JRS2NybWxBSjBSOGJmSHNISnBCSUtxc1ZDN2fSAZMBQVVfeXFMUEhsV0VMdGU1eU9VT1NPeWtmR1BTR1YyMXRhR0FEclZxRkpHWGt1OVVHblBOTWNqTGlCaFI4Z0NPODR0MFFRbldtUkNoc3hGUlQ5LXROcWdWZHZTVVBsRWUwXzcwSWtPMHdTUUNrUjFjV0JaZkFsbV9SUUtjcm1sQUowUjhiZkhzSEpwQklLcXNWQzdn?oc=5",
-     "publishedAt": "2026-12-29T07:30:00.000Z"
+     "id": "4fa6c51ea10e",
+     "title": "画像・写真 アニメ「ポケットモンスター」最新シリーズをABEMAで無料一挙放送 劇場版長編、短編・スピンオフほか計57作品も8日間連続で無料放送(2/13)",
+     "source": "WEBザテレビジョン",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KZnlWV2RHZl9FYU1NRnd2cm9PNXM5X21NMXdTMTV2MFR1LWt0bjRkbEJaZnJNQzAyZkxhekNoX0k3eXhjYVp4RHJDVGRXSlNIR3pFRXltdHBaZw?oc=5",
+     "publishedAt": "2026-12-30T22:23:39.000Z"
+    },
+    {
+     "id": "1b9b240930df",
+     "title": "【あすから】1996年の初代商品を復刻!「ポケモンキッズ ポケモン30周年記念編」発売 リザードン・ピカチュウなど初代造形を再現",
+     "source": "オリコンニュース",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0TTJMSHlFQnY2Nk83Sk1iZDlJUU9YLWtyY1FaeF8tTC1OQVAyQUpSWF9CenpFeEdaXzRfZS1nMWREQTViaFRLRVFHOTJ6THllSEdPMVlfWk5Idw?oc=5",
+     "publishedAt": "2026-12-30T21:16:23.000Z"
+    },
+    {
+     "id": "0547b21b3181",
+     "title": "しまむら2027年初売りに「ポケモン」福袋がやってくる！ピカチュウ＆メタモンデザインの可愛いアパレルとブランケットなど5点セット",
+     "source": "インサイド",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00d0UzQ2NIWDNSTmFvMWRNUTRiUGhic3RoUndpM0s3cnVRU3NxOS1xektkZTgtVmVEcHpPcURDNHF6VmxRVE5BY3RSYWVZUHd4UE9zQWdJMW9NYU1QQ190Y2VsVTFQWXA3N1E?oc=5",
+     "publishedAt": "2026-12-30T21:00:02.000Z"
+    },
+    {
+     "id": "8d33d44e4493",
+     "title": "アディダス『ポケモン』コラボ靴を発表 ピカチュウから着想「メガライドF50」",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lU0tjZHlqVWVXZXY5ZThVTl85M3lkQ0EwbTNFc0pFX3JsLUhKeHduUlZDRG4zd2ZtV3lhQlF0Ym9xMW1xZUl4UExCeUVyVWlqeVlVTFBiektzcjZZdG4yUlNrUDhnMm1pbEdIUHBmNA?oc=5",
+     "publishedAt": "2026-12-30T20:48:45.000Z"
+    },
+    {
+     "id": "d81e3e79d098",
+     "title": "長崎：ポケモン×名産 大集合 長崎で物産展 グッズなど６００種：地域ニュース",
+     "source": "読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZNllRZmpTYjc4UFFwUXlXeUhSZU5hTVJuSU1aTDVMNm9OOV9DcW9HYjhvYXM3MHdScl9tV1FwU0U3WlVNODRqdlc0d1RhRVA5OHFDd3ZoSHNkSDN3STU1dzNtV283RFU0S0ZweHk5WHdhYjFM?oc=5",
+     "publishedAt": "2026-12-30T20:00:00.000Z"
+    },
+    {
+     "id": "87de56f8a68e",
+     "title": "『ポケモン』リコ、ポケモンコンテスト出場！衣装公開 衝撃の第147話あらすじ＆場面カット解禁",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd21JcHJxZVB4ZktDazJTS0xKREVtX2RmcnVCTy1lNWp5X01sX3FZMnJUMkl5NHBBejdGN3JDb043SjRad0J5UFJNQWQwNEpzcHg2UTZBRDBOdjUzYk51MjR2aE9pYTdlRkFqSjF2bjZkNEtpdTlUWHl6YnpqbnVueGpSNllpRUptVWUzOXItZ28zR2o5Q1A2RDVBN0MyWldJdmlwRXVTQ1M1R25kcjJIbjR6aDQ3LVpJU2dBWVhMTmtvdl9yeFM4Wm5FY3htUQ?oc=5",
+     "publishedAt": "2026-12-30T16:27:32.000Z"
+    },
+    {
+     "id": "c1ac8f135e88",
+     "title": "【ポケモンチャンピオンズ】サーフゴーの育成論と対策・パーティ",
+     "source": "GameWith",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YRmZyR3NuaDllX3Q1THgtV3BSbENvTVRWbDA3dEV5VFF6VThENnVXVE9xSzY3S0daTzhfVkhPam5RbnpjWjNDQWhFLVJ3VjhIRHQyUks0MA?oc=5",
+     "publishedAt": "2026-12-30T13:13:29.000Z"
+    },
+    {
+     "id": "129901526178",
+     "title": "【ぽこあポケモン】うみぞこのゆめしまの伝説ポケモンと行き方【ぽこポケ】",
+     "source": "GameWith",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50MF9DWVJHUzROOEk5b01abEVrcUpFMWloUXZ3UFc5MHZKdThSZ1JEREZXZXFUVUtPalRFd1ZGWHB4alpfTFE5eVNXUjNYaVQy?oc=5",
+     "publishedAt": "2026-12-30T11:53:25.000Z"
+    },
+    {
+     "id": "02dfe5a61f84",
+     "title": "ナツメの眼 : 旧裏 [PMCG-GYM3](ポケモンジム第3弾「ヤマブキシティジム ナツメ」)",
+     "source": "SNKRDUNK",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwdlRPYnBEemw0T0dXX0xNLW16aUV6Ri1UVUpYTGVlc0JVMVQ3QWcyLThQOXRLOXZOYlFfTkFJUTJMS1Ric3FPUUN0MndNNFgzbmpIV1F5MkV5RHhwaXNz?oc=5",
+     "publishedAt": "2026-12-30T10:36:28.000Z"
+    },
+    {
+     "id": "09af4b7e55cc",
+     "title": "【紅白リハ】特別企画に出演する「ポケモン」のピカチュウが登場 リハーサルを終えた感想は「ピカピッカァ！」",
+     "source": "中日新聞Web",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzaUhaZXlRNGpKOHdyNlN0UjBEaHJERDNEZVJwUEhfM3lhT0F5UUVYR0JkV2R1bXJkSFhZa0pjTl83aVBUbGZtWEg2UnZ3M2RXVHAxZQ?oc=5",
+     "publishedAt": "2026-12-30T10:09:27.000Z"
+    },
+    {
+     "id": "709fdc4dddcf",
+     "title": "「福砂屋」のカステラにポケモン「デンリュウ」デザインが登場！2個入りのギフトセット（ファンファン福岡）",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sdW5VUHhkYVd1WFp0V2lNS2d1ZVhnbkV6X1hOVklxMkdnRUVCc3c2SkZpcUJHQ3NrN1JkblNMU1hVMTBPXzFoeGpDc1otWGp4UFdGSHJzdnVXLVBxR1dpbmdDXzJxcTlGWEtST0hFS2g4THJhTTNKbUJoV2RVamc?oc=5",
+     "publishedAt": "2026-12-30T05:30:02.000Z"
+    },
+    {
+     "id": "a8f3e5456efe",
+     "title": "ポケモン新番組でサトシ久々に登場へ リコやロイ含め過去の活躍シーン＆エピソード深掘り紹介",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT0NfODZCcFZLNjlVVnpJZW1xMW84MXZwQjJyTURGWF8tVkZVcV95MEN3M0VVRnNiQ1ZDWDgzWkhnRjRoUGRCc1ZEdUFpR1BpU0wxdmhtd2JwcDhWRVQyTThjZWNxM0tIajMwWGhPTEIwYm5KOF82M1ZCbjJJQW9CSExUOUlsT2Y4T25nTlVNWXpCZGNCWjlSR3MxU2I3WGZ0b3RTM0dDWGY0b09ueXZnQ1VvY2szcF95UmJUanJrWnhyeVFEWkJ3b0FzS3RQbWR2b0dRbkprSloxUktOVFh4bUFyd0w1T2t1?oc=5",
+     "publishedAt": "2026-12-30T03:31:13.000Z"
+    },
+    {
+     "id": "524bb9f7b339",
+     "title": "「ポケモン」“振袖”で二十歳まで進化♪ エーフィ＆ブラッキーのデザインが登場【1月9日より予約受付／スタジオアリス】",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aUmRVNlBPWFlHM2VENXY5VjVGV1QtcnFxNnpqd1pnTXdMWXRPWmpVNmJLQWh5QnJTc2lOYjdtb2dyU2pjU0x4aU1qSUVoT0g2RWpTMVNpZnJ3ZlY2VlpGZjVkcVNzU2Q2ejMtTDZCX0NQbWhwdUV0TEZOcy1IYlk?oc=5",
+     "publishedAt": "2026-12-30T01:30:03.000Z"
     },
     {
      "id": "5dc79c68e053",
@@ -572,34 +586,104 @@
      "source": "Nintendo DREAM WEB",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNNE5tUEJlLXFPYVpHd09wRzlrbFRXZG1fOXdaMnNJVldXblYxY2ZjUlJrME8zWnZHRXd4UXNycXNLcDk4MGF5QXRqOVpDdFU5Qmc?oc=5",
      "publishedAt": "2026-12-29T02:53:28.000Z"
-    },
-    {
-     "id": "89403d2b2ed2",
-     "title": "「ポケモンキッズ ポケモン30周年記念編」が発売！1996年発売当時のパッケージデザイン・カードが復刻再現",
-     "source": "Saiga NAK",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43d2E0SzZrWHdSSHRjbzFlYVJ1R3F1RkwtTndvQlk1dVhPeFY4S1hJX3A3ODNTbGQzZTUyLXZqU2tsQWJsOEppZUc1Wm9haVFPNUVQUlNEWWpyZXBmanfSAWNBVV95cUxOWjFJejN4RGZoY012N24wZ3Z2Q1RjMGlza0YwS29MR3lOR3VtWV9QNldsSmc0aUc2cTFFNF9GT1E3VHZCaDlmdnZ2bERoYjluaTd0S1MxLXdkSE02RzFnMFNVMGs?oc=5",
-     "publishedAt": "2026-12-28T07:37:30.000Z"
-    },
-    {
-     "id": "74d6be3b79a3",
-     "title": "「ポケモンキッズ ポケモン30周年記念編」本日発売。1996年に発売された商品を復刻した食玩",
-     "source": "4Gamer.net",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mbU80NXY2YnJGaTJOTnRSMHlha09OZ2REUGJuRHkyYlFSeV9uNWdIZDNDQS16X2FkOEdiX1phS1VrV0RldVZLckFvTGQ3STRYaFFNZEVvX1YtOUdseEF1aE91cw?oc=5",
-     "publishedAt": "2026-12-28T06:07:11.000Z"
     }
    ]
   },
   {
    "id": "politics",
    "name": "政治",
-   "updatedAt": "2026-12-30T01:30:34.427Z",
+   "updatedAt": "2026-12-31T01:16:23.114Z",
    "articles": [
     {
-     "id": "9c2a90b899c3",
-     "title": "令和8年の国会質疑から【第2回】",
+     "id": "ebd9b530cfae",
+     "title": "広島県議選に元国会議員続々名乗り、3人立候補は異例 現職に警戒感広がる",
+     "source": "中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ibUlhU2FpZ0g1T3J2SWtIZkxISjZPbFMzYXNIWWR1QXFaSllpQVdqbFpsX3lqanhUbnppbGFEWjZTVW9kOVdLci0tTTFnUzBVVzVIQnFTSHZhQQ?oc=5",
+     "publishedAt": "2026-12-31T00:23:24.000Z"
+    },
+    {
+     "id": "c82370f7bfa9",
+     "title": "社説：国政この一年 数の力、理解得られない",
+     "source": "秋田魁新報電子版",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9za3RSMzV4dzEtWnRyRkphY2xyMHdneWlqZE1oUUpYUm1IWWdaUk41bVMtOGNVNEVpVnh1U0RmUG13SGVuSWlwdE52bGdjRTZZMmxSTjMyRll2Q1dVendsOGFB?oc=5",
+     "publishedAt": "2026-12-31T00:18:00.000Z"
+    },
+    {
+     "id": "7c04434b44cc",
+     "title": "令和8年の国会質疑から【第3回】",
      "source": "日本教育新聞電子版 NIKKYOWEB",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWX1VvTzNlSV9OalJSRzNpZnhTby1NUXo5NUR3S0lrSElrLUhia3l5ZVZ5Y0NLUjNDTnkyWEZ1NTRzSEdPUGZQV2pjaGxTSHJHU2o4X3kyRlBJeFlaQkVCWjB1Wk9aUQ?oc=5",
-     "publishedAt": "2026-12-30T00:02:31.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQNzBYclEzcl9HRm91SFpmMzFQUU9nVmg0LURaSFlWQmpwTFRibVhQX2tDVkUtSWtFQUd2aEZqeTg3YUVYWnluWjN5S00xV2prQ01OVnBRdjhGQkNQM3ZleVNfcUtIdw?oc=5",
+     "publishedAt": "2026-12-31T00:00:53.000Z"
+    },
+    {
+     "id": "392a084b1fce",
+     "title": "2026年 年末のご挨拶",
+     "source": "新・国民民主党",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyNTh6UUdSLXI0NE93eUt4RGw1Q3JYOU82ZXJLd3M0Q0FnVVM1cUhlVmhtODlxTmdHMV9FdXhDMUhsaXpFT094VV93Vmwtdlk1Nnl3SFZ2OElDS210?oc=5",
+     "publishedAt": "2026-12-30T22:03:18.000Z"
+    },
+    {
+     "id": "d83fb87b0381",
+     "title": "比例３１減法案異論押し切り提出 自維国、今国会成立目指す | 全国のニュース",
+     "source": "福井新聞社",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HcUo4VllQc1FjOHNmU2xGLXl4RUNrN3U2QUxCdkRlRE5TS3dSSklGSFpJcmNsZFNlM2JsNmFHRWd1U1FqckFLc3N1cU9ham9ISlhIN0s3TjJjM3h2R0xfVHhEOG55WWt3WnIzaQ?oc=5",
+     "publishedAt": "2026-12-30T21:23:42.000Z"
+    },
+    {
+     "id": "b099e21d5691",
+     "title": "国会質疑・タンカー法案について",
+     "source": "選挙ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EZk5xVmloWjlnZC0xTnZ1VWoxYzdLWTE1WGZCZGhZMi13RWJtTFBucE13bFNqeUp0dHJrazhfWUx2cnpEYllZWXFBMkU1WjlOMHRFRFlubWhVSUFjQWFZ?oc=5",
+     "publishedAt": "2026-12-30T20:44:07.000Z"
+    },
+    {
+     "id": "3c954685d698",
+     "title": "国会議員動静（12月31日） | 行政・社会 | 佐賀県のニュース",
+     "source": "佐賀新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBibW5tRHNfSzltX0x4NnZXcklWb2xGcVZCOS1tamRKREJVcW5TaW9JQkViSU51dThDVnVwSlRIS0dZcDVhTHluUzVTR045WDdGcG9XYTRn?oc=5",
+     "publishedAt": "2026-12-30T20:15:00.000Z"
+    },
+    {
+     "id": "0a0c50c95fbe",
+     "title": "高市首相が冬休み入り 国会や外交へ英気養う",
+     "source": "沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kQ3kxb2JBaXBKWlIyX0NHQ2Jid2xzbHk0QThpS1BWV3lMaVNYaWRDenpVcDFuV284NEZiaG9QTEg0YU5fNjdUbU1BcVFsZ3daaE5CbnhvTGhNU1gtOGc?oc=5",
+     "publishedAt": "2026-12-30T18:57:00.000Z"
+    },
+    {
+     "id": "6695a2744b46",
+     "title": "タイ国会議事堂で「こどもの日」イベント 議長席での記念撮影や議場見学など",
+     "source": "newsclip.be",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEdhUllFeWdqUHpBRWt6NFhrWkJQUVNZWnJHX25rTDctNzl6T0RDVjlGNXEwRHpNbHVLVEZ3LVhfanZEMWpkUlBvbGFIbDI5U1Yyd2tBdDNBZw?oc=5",
+     "publishedAt": "2026-12-30T17:39:58.000Z"
+    },
+    {
+     "id": "e1de0ca4c239",
+     "title": "社説：高市1強と国会 議論軽視が政治ゆがめた",
+     "source": "毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Bek1TVm5rMV9WYUJxdWJfRGRRaHV3LWZjSVJEVTNaWXlBX3VzTjZ5MW9oakNRdzdtSkVwY0kycHNZNXJkcjlBZEQyOXhfc1M0T3RXdGRWdVJCNzQ2OG1kZy12dGljOHo2?oc=5",
+     "publishedAt": "2026-12-30T17:01:10.000Z"
+    },
+    {
+     "id": "723e94c639ca",
+     "title": "ナオキマン氏の政府広報起用をめぐる国会質疑について（西田亮介） - エキスパート",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakJBVElIOFFiTkNnTzlpU2ViUWpsOXBiaFVNSE5vVU16OVpyb213Vzg4U19XakdlQlRkQnZJbWtBYUhLOGI3cDNkdDNBaDFDdXNZMncyQmpPd0lBckNfUXJPRG9INTlGTXVaVXVCU0dSajM4M0Y1VXFVYnpOOG56X2ktOEhWdjZV?oc=5",
+     "publishedAt": "2026-12-30T10:36:23.000Z"
+    },
+    {
+     "id": "f90bc6414f8b",
+     "title": "「ますますよい国会議員になりたい」文科相辞任の関氏、未練タラタラ退任にあふれる失笑…埋めがたい感覚の“ズレ”とは",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SSFJTYjBqdFdqWXhBMW53cEQxYkNuTVQtNjNscjJfNTJ0VE16WVhUbFhKWmdlNjdtbUhPLWdZREpDcDM4dEVTUUZfWXQtYm1jS05vRHkwVFBGLWh4WmhkOTZCTlZhc3hkTlVUWHlNU2oybWVuWmdoNjVBbG0ySkk?oc=5",
+     "publishedAt": "2026-12-30T08:30:17.000Z"
+    },
+    {
+     "id": "190e5090d984",
+     "title": "国会答弁の作成支援するＡＩ導入 政府職員の負担軽減、デジタル庁",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNRFJpZkFSUTNabzlDSlM1anRmUHpLbERld2JyNG04SldPbzcyQ1lyTmlhUFFuRTNsR1Q3dEtlN3l3ZlY2U3lkRXFhb3VxRlN6X09sMERwalR2RlY2QVhQYkhxaEoxZw?oc=5",
+     "publishedAt": "2026-12-30T00:25:53.000Z"
     },
     {
      "id": "cbee0ff97ce3",
@@ -607,83 +691,6 @@
      "source": "朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XVDU3QTFROVJIRHdsbTVZS2RjREphdkZkdVB3MUtsaG41TmhPQjlIN1h1ZzJidW9HZGdzbl9vZy1JM0lhTTR0aXJ2ZXlMeDZqcGQ3S0tNUVFNWUhtVDE1UWJqX2plOFE?oc=5",
      "publishedAt": "2026-12-30T00:00:00.000Z"
-    },
-    {
-     "id": "8cc0257fd1b4",
-     "title": "高市政権の支持率が高いのは「国会に顔を見せないのに、自分の宣伝には余念がないから」…ビジュアル戦略に政治資金1300万円も「メッキがはげないための工夫」か（デイリー新潮）",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YbmY3SEpTbUVNZjA0VjY3TFBia09VakRmdU5nUEw1YXVqa3JTM0lOWjkyOVNZWG9ERFIxTDhtbW9UR3F1N0hlNUxySnJHRmJGX2tRRVhwQkFQSktfME9MUW83WVdYN0NWYWVsaUE2WE1mWVdpalVkcnBDbWtBS1U?oc=5",
-     "publishedAt": "2026-12-29T23:09:39.000Z"
-    },
-    {
-     "id": "29fd10f57079",
-     "title": "韓国国会、ホルムズ海峡付近への海軍活動拡大を承認 イラン反発",
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnlaV2FoWkhWLUVMOWpPTGNxWUpsUG90X2k1QjZIUndhRVJNMnExZEctNlB2by1VcTE2QlBxSGxSS0h1UlA1WFE4NEVTWkNtLWhLZ1RwNlljTEJ6RnU3ZnlTanNIU1VRRnRUNWRXbTg2ZjQxZ21lTl83UXJ2R0tIRUtjaXhmOG8?oc=5",
-     "publishedAt": "2026-12-29T22:11:22.000Z"
-    },
-    {
-     "id": "86551d102e7d",
-     "title": "高市首相冬休み…国会、外交へ英気養う 年明け福井で日韓首脳会談へ",
-     "source": "福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xWk1RNzhpUWN4VHhLOUF4eTJkd0JPanYzRmxXdmViOHVZLXZ2YXRVb0xiVGhBUlhYbVZ6MW15UmRoS1daXzFFamZsNFlWU3diaHhodE5rU3NVTWhJTXc?oc=5",
-     "publishedAt": "2026-12-29T22:06:30.000Z"
-    },
-    {
-     "id": "8034f7ba8d4b",
-     "title": "衆院議長、国会正常化へ譲歩要請 皇室典範改正案を「最優先に」",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1cDc0Sy1tc1piYmc4dW42elpFQy1ObGlBRS0zTVdSWk8tWUdvYmFPZE5MWjlxY1A0cm44X251NFpydEJjWEpJZEcwT1RwSm9SLWY1QzFsdU9saTdpQTZZWnA4SFF5WldTMElTTGwySQ?oc=5",
-     "publishedAt": "2026-12-29T20:04:06.000Z"
-    },
-    {
-     "id": "8c7b71b88e13",
-     "title": "消費減税「議論尽くされず」 臨時国会閉会 石破氏単独インタビュー",
-     "source": "日本海新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Mc0UxRkd5Zi1OamZyRFhfcG9nLURlbS1XOW5GSTZGbm94WmRkOHpYVWY2NzBMYzdhU3piWG1CeFo4Q29pQ0xoRV8wMGRYTy1J?oc=5",
-     "publishedAt": "2026-12-29T20:00:00.000Z"
-    },
-    {
-     "id": "8f89efa24a8c",
-     "title": "質問なるほドリ：なぜ国会改革を進めているの？ 非効率さを与党が主張 首相出席日数も争点＝回答・東久保逸夫",
-     "source": "毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CeXpzbDdfWHNnQnRKc2s1ZF9SUmswX05NMjNOOUVFcWVHVGJvQWVvSFVhbnVtQzJSdHFPWDA3UWk2RXdiRlZnaFQzZ1lGWHVGMFpGYngyV0FoYjdVZ01ObEFKR29uN2l0?oc=5",
-     "publishedAt": "2026-12-29T17:01:23.000Z"
-    },
-    {
-     "id": "1bff64a9b29b",
-     "title": "5年間で160兆円の官民投資と、国会に出る13法案について考えてみる｜BRIDGE VIEW ロケットスター荻原猛",
-     "source": "note",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kb3QyQXEtd0lWb0tYakVwNzRKa1VxVGlQbnR5Zl9TeFdEY3dRMzV1blJjQmZROG8yVHI1RDFfNll0Y0xPdWJmMHBwakxJa0tkNF95Q05vNUEyS0E?oc=5",
-     "publishedAt": "2026-12-29T16:26:25.000Z"
-    },
-    {
-     "id": "7a77001b0439",
-     "title": "中国首相、ＡＤＢ神田総裁と会談 高市首相答弁後、日本人とは異例",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qVUV0NHV4NGJNcTh1MGk4V1Fac2UxYmNTRmFlb2hBdUNsVjF3M1lUMGQtOEtBOG9RTDFlWlFhS0wzbTY0RDlSYmlzNVV6Wl90MnBPRnVzWWFXb0dBd2dYQzFSc0Z0Tk5CSVdiR1N1NzlXMUE?oc=5",
-     "publishedAt": "2026-12-29T16:05:27.000Z"
-    },
-    {
-     "id": "ce50c1fd3539",
-     "title": "韓国軍の活動範囲拡大、国会で可決 ホルムズ海峡650キロ手前まで",
-     "source": "TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMX0ZSaU96eGkwN0twTXNDQ2psSGo1VW1wNm9OTFJjTlNUVW9NYVV1bkw4SHJEYkNKOG1BaGQ3OUh0UWZhSXhnZ0NHb01CVjJvRDI2OXNYVQ?oc=5",
-     "publishedAt": "2026-12-29T10:40:39.000Z"
-    },
-    {
-     "id": "fe97f232d333",
-     "title": "韓国国会科学技術情報放送通信委員会、サイバー対応点検は「半分」…LG Uplus捜査遅延・ISMS実効性が焦点に",
-     "source": "BigGo ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5TmZ1OVI5OGdXcG42S3Jtc3VHbXE2QWstZC0zTHA2TV9VZzkyaDhUVEVYWTJ6cExJMmx5S21NcnVpZGlzR29Bc0pvRlUzSHhuNmZQZWpndzRIN3hJOEZZN1ZnQndwemhINWZZS2Q5cFVuR1hn?oc=5",
-     "publishedAt": "2026-12-29T06:05:35.000Z"
-    },
-    {
-     "id": "aeb42d4b4e39",
-     "title": "実は既に2年以上棚上げの政治資金監視委員会実施法。「次の国会で」は何度目か：参院与野党申し合わせから",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY25rUmZ3T011emw5Tjc1SWtKOWVpOVEtZG9nZjhCSk10azlJLTZJOHlhSDlhc1FvcTUxSjU2Ym5nZ3hVcGtHUGVrQWd0OUExTkt1VWhPRXRiZXBxbDJvZWxMNGNhSHo0aWRFdW9QZGhXQ0dtZUV5OVlmMDhqbFBGcy1IV3BoNTNo?oc=5",
-     "publishedAt": "2026-12-29T03:29:05.000Z"
     },
     {
      "id": "d73cb6268339",
@@ -721,13 +728,6 @@
      "publishedAt": "2026-12-28T03:50:00.000Z"
     },
     {
-     "id": "555ad9f6d21a",
-     "title": "辞表提出の関文科相「国会審議に影響与え、国民に心配かけた」「法令違反なかったと思っている」|社会",
-     "source": "神戸新聞",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yVDdlRjJMSkFoSmM4R1JkeDhEcFJVdVQ1MHNrV3JDUnBnNnYxcjl6UkxFamJXSUxHd1V3RHczN3h6dmM3eVlzcXhTYk9xZS12Sjh4TTFrQnVjZ2kzak1fdHBkVnNFUTR6X1piZlFB?oc=5",
-     "publishedAt": "2026-12-28T02:33:59.000Z"
-    },
-    {
      "id": "e7f482777f82",
      "title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力：答弁案の作成から確認まで、業務の流れをどう変える？",
      "source": "ITmedia",
@@ -739,28 +739,77 @@
   {
    "id": "jobs",
    "name": "就職",
-   "updatedAt": "2026-12-30T01:30:34.427Z",
+   "updatedAt": "2026-12-31T01:16:23.114Z",
    "articles": [
     {
-     "id": "60a1ced698ae",
-     "title": "＜画像10 / 10＞男子就活生必見！最強好感度ヘアスタイルはこれだ",
+     "id": "b5decccf7cf0",
+     "title": "「AIの活用には自信があります！」の落とし穴 就活では優秀に見えたZ世代の新卒社員、入社後に現役コンサルが覚えた大きな違和感（マネーポストWEB）",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16WWE4NVFpYUdOcFN3Mi1UN2EzcV9UY1dRTTlkNi1BQ2FyY2FOTXpsWWZ0azFpRldlV1FBQnlwN01yTFlBOHctenYyT1V1ZmxMc0ZlRFVpdWVWN3Q0alZuR2xoV1FjUmNqQm5tajVObm1uMFRUR29xQmZ5T2FTQjg?oc=5",
+     "publishedAt": "2026-12-30T22:31:14.000Z"
+    },
+    {
+     "id": "fc76f71b0b28",
+     "title": "仙台の街で聞いた「２０２６年はどんな年だった？」　２０２７年の展望では就活への意気込みも",
+     "source": "ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRjI1elVhQVExMDRhM3Z0ekxRTVB6dUxGYTJUWlU5M0xzdmlJdjJUNHB6UVM2OUEtVEprQ0V4R3FuQ2FTT013VE9rdkd2cEhPNTREYlpmNzJ4TG5rQUN0d3JGNm1pSXFCV2RGNzZxY9IBdEFVX3lxTE1Vb0U5bngzaXFpc0xWRzMwelJheHVUTGhtM3NTMUZTYVBEVENQS2lHTlBXRkIzS3hLT2RoQ2VtRDZFMUdqczA5TzU4eG9pYW13b0VzU09rbjNHNWNpbGY3MFdIdUZfOGJkT2xZQ3IzOEgyZ3d6?oc=5",
+     "publishedAt": "2026-12-30T22:05:33.000Z"
+    },
+    {
+     "id": "990feea20624",
+     "title": "就活でやらかした話(108) 【漫画】番号がない＝不合格だ……その数日後、届いた「通知」",
+     "source": "マイナビニュース",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XN2RmNWs1QnRJY2JZaEExSG1SaGlRYk1qeVBGaHFINjFQRHR2LW50UHQ4YlpYTVpyLUltS25xVVMyb2hsWnFvOVVsWEtBSDM1QU5XWWpHcWFsZWxFUzZ6aTdn?oc=5",
+     "publishedAt": "2026-12-30T21:33:00.000Z"
+    },
+    {
+     "id": "e233e7679877",
+     "title": "＜画像3 / 8＞就活学生に朗報！ 学生寮経験者の意外なメリットが明らかに",
      "source": "ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuelpjYVZ5cEloZWhSeHV4dk1yQWZzaElvN2tRQnc0RTZmbTI3Y0hiZFY4c01DaE1mQTg2WkRzanBBSzJUclh0WDUzQzAyQWc1M250Tm42QzdYVXprYjY2cnQ0M3BaUGZ2bHc?oc=5",
-     "publishedAt": "2026-12-29T23:31:39.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XamNPUk1YRzVGNUdJLUd0dVdTcTBrbEJKNEEzZnFFcGQ0UFZBRWNTU0xfS25nX3gxaUgycFJNa0I4bm1IWEM4ZFNGVG1iMEZGX0lnSXFxMFVxcVhPSVJJSkZrb240cWN2?oc=5",
+     "publishedAt": "2026-12-30T17:05:29.000Z"
     },
     {
-     "id": "a67f1e41e2c4",
-     "title": "就活生のおいはため息、部長の叔父は歓迎…政治・宗教に続く家族の火種AI",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjZ0cXBENXhheDFuX2VkWmN6bmpTQVZBUWhPY2xTb3dQMHNIRXRCUjlvdzBVcElBVlBQRHBQZF9fLV92aTdsLWk4NmlGdjYyVEtCbHZwNndjczV5Wm9yTHd5ZTJhQ3EtbkltaUZMWUtKZXUyaVpqdHplZ1pYTVpObA?oc=5",
-     "publishedAt": "2026-12-29T22:00:00.000Z"
+     "id": "b6cd60b7ec98",
+     "title": "その自己PR、採用担当者に響いてる？ 就活のプロが実際のESを添削！ 好印象につながる例文3選",
+     "source": "au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5dkN4Y0R4QzhEV0FWMFlaWmpoSHlSR0YyUlM2NlktMDdXeGRiWUtYU2dzU0NKVFNobVI4UGdPMUNDbG5SdGhfenFncWN1TFhGanFyTmhnM1hXSEctd1UtSnlRb09OWUpfVkpaWkFB?oc=5",
+     "publishedAt": "2026-12-30T11:00:00.000Z"
     },
     {
-     "id": "cf1c57812ce0",
+     "id": "c384f136c9f8",
      "title": "大学３年の３月から採用選考開始 就活日程前倒し、政府が指針公表",
      "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UQ0dVS0dXNnRqem9BdHNuSk5XRXFjSmdzVWlhUWtoTlZuRllDTUQ5NFhndmx3UTZQR0Y3OEVfYm8yQ1hVbnR3ZnVKN3hLR0pRUnRZenFMajVuMUpGTlVoS1NqVQ?oc=5",
-     "publishedAt": "2026-12-29T20:24:51.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSmloNFFCY1BqZU5hMDhrV3htX1c5R0ZCVzVUblFsckUyUzZMeTZHRW9lR1lKLUVneDdJRXd1OFNFdWdEQ3FwX2QwM2JEb1NJSjZuLWt5Z2ZMN2tSb294ZVNjamJnZHA3dGRyM19xR2I0UnY1M3p1aUZZbmEzd2t0OVZGUUtnNUtG?oc=5",
+     "publishedAt": "2026-12-30T05:27:41.000Z"
+    },
+    {
+     "id": "a17b2d74201b",
+     "title": "【大学生のお金と就活調査 Vol.3】就活での生成AI利用は74.5%。ツール利用者の61.6%がChatGPT・Geminiなど複数ツールを併用",
+     "source": "朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hRlVFT2l3WWFVX19vUjBjeVFKYThvTjFodlhPOUhIUXVKVnhMbUhUWUlxWVlBR2RUdEtycU1QcTE0bjJ4Yk13QjQ0MEl1bkh1blVSMFlaR2NrcG8?oc=5",
+     "publishedAt": "2026-12-30T04:38:41.000Z"
+    },
+    {
+     "id": "0edd273902b7",
+     "title": "元パ・リーグ首位打者も就職活動では門前払い…63歳で保育士になった高沢秀昭が68歳の今も働き続ける理由",
+     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEpzRVVqOUFVeXdRUDgxN0NJMzV1RE12TGdtQnkzbDJTUFhkZ2p2MWJPZE1CN1dHeC1fbnFTek43bDZHNUI2N0lxSXBGV2VaOEdEcWdXcGg2ZTNWVHpvTHp2eHNMUVdnSXkyNjVSbkZYOTU2bzlwZUhrdlU4RlgyOE1BaDlTbEpT?oc=5",
+     "publishedAt": "2026-12-30T03:30:00.000Z"
+    },
+    {
+     "id": "79463044bd8f",
+     "title": "長崎空港にＪＡＬの大絵馬 受験や就職活動を控えた学生らを応援(1) | 長崎ニュース",
+     "source": "NCC長崎文化放送",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04SW5YX0hGdlduT0VrTmFhTi1qTFI5SEJuWXRpZnl5MEo3TW94MVEyUGFxS2EzaGNUTTBCYXlsZW9veUhlSmhoR1V4QWJTSnRUX3YyUm53dHBKd0VfalZhRlpsamc?oc=5",
+     "publishedAt": "2026-12-29T23:06:37.000Z"
+    },
+    {
+     "id": "53001bae0079",
+     "title": "重度障がいの22歳「それでも働きたい」と就職活動…しかし「制度の壁」 ドキュメンタリー話題で受賞相次ぐ",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94czR1eDlGU0pta2QzcW9wUkRYMExhQlotQkU5Um00VFJoT0N3WHZLUnlKQ0xfVGZsWTlNeTlWWm5ZM3Y5RXdrRGdheGJGQ1pxTmdsdWNTUTdEYU9WRlE?oc=5",
+     "publishedAt": "2026-12-29T21:45:33.000Z"
     },
     {
      "id": "54a6ff7d62c7",
@@ -770,39 +819,11 @@
      "publishedAt": "2026-12-29T20:00:00.000Z"
     },
     {
-     "id": "a566b453fe5b",
-     "title": "地域で働く魅力伝える 鳥取で就活イベント 学生ら１６０人参加",
-     "source": "www.nnn.co.jp",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bkowLWU3WkpleDJfWmkxaVJsWGl5amxiYlZBNjkxZE4zOU1XZU5vdVk2blRIMXJNVndXbmZtMlFJMFRxR0pqbUhKN3lkalRh?oc=5",
-     "publishedAt": "2026-12-29T20:00:00.000Z"
-    },
-    {
-     "id": "525459716083",
-     "title": "社説（２０２６年１２月３０日・水曜日）＝就活３カ月前倒し 選考日程 透明性向上を",
-     "source": "静岡新聞DIGITAL",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yVVhmZ0xPeHFKMU51R0otLWhpSEhwSnVDMVptRnFaY01iQWVtZGJUbFF5MEFtcG5wb0dPUW5RaVdpVm1SVGFTdGVHY2tSZw?oc=5",
-     "publishedAt": "2026-12-29T19:30:00.000Z"
-    },
-    {
-     "id": "7dcc1904efd5",
-     "title": "＜画像2 / 9＞不景気で“就活参拝”が増加！就職＆資格試験お守りも人気に",
-     "source": "ウォーカープラス",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbXlwMldzZWIwamZoMzF0RGd6cUE2Mk1MS3dUTzAxajgzck93clpOSFhFWWpuQWxWVi1ERXh3WHRZMUxDaWk0ZjBCMVhOSkhROUpteVhzMGRBRVVaQU9VMlMxQnoxN3c?oc=5",
-     "publishedAt": "2026-12-29T16:41:55.000Z"
-    },
-    {
-     "id": "1716f7a63925",
-     "title": "【2026年読まれた「働き方」】「ずっとなくならない仕事」の“ブルーカラー” 就活市場で活気づく AIの台頭で働き方に変化 年収額の伸び率も高く幅広い世代に人気 (関西テレビ)",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUJDU05ISnYzWEJ1ODRDMG1uYWJOeFRrUkIxY1RwUS01aHl4MHNEMUp0Ym41dmE1QllWb2g0ODBLNEN4aU9WcTN3dFh6VC1vaUpfcVprS1dWVU5ONTh1NHlPbXEtWGhFRWl3aFhUdFhjRHk5dzFfX2NwSEFMV0wzbVdPOUlUOGFSS3J1V3dn?oc=5",
-     "publishedAt": "2026-12-29T08:00:01.000Z"
-    },
-    {
-     "id": "531d0cd62684",
-     "title": "元パ・リーグ首位打者も就職活動では門前払い…63歳で保育士になった高沢秀昭が68歳の今も働き続ける理由",
-     "source": "au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNDJIeU92eTVhaG5sRUFoQkdtVjhteXVFbHExbGROZ2U4cVZ5eHdzMDRuVG5rOFN1alpUQWJ6RmtpVXF4UG5UcDJTZ2NhWTVabmI3OVdWYS03Rkp2WFZYNXlCY2JLbWhXeDlXVGlR?oc=5",
-     "publishedAt": "2026-12-29T08:00:00.000Z"
+     "id": "3f4c024f166e",
+     "title": "28卒、大学3年12月時点で内々定獲得率はすでに約3割 政府の新指針よりも早期に進行する実態が明らかに",
+     "source": "PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LUkwxaW9RZ3JhY0dtY3NjVHp2VFJDR0o2bVphUGZBUzBGSWhOYm40cmNtUUlTU1RLZXZEcWFtTFBhMUY5ZV9kRXlBT2dJRWNGMEhuVkctTUNBeUZ2QlhQX0FZNEJBeUYxSFRv?oc=5",
+     "publishedAt": "2026-12-29T02:00:02.000Z"
     },
     {
      "id": "b874e13db518",
@@ -819,20 +840,6 @@
      "publishedAt": "2026-12-28T23:01:16.000Z"
     },
     {
-     "id": "458bc9d7b290",
-     "title": "重度障がいの22歳「それでも働きたい」と就職活動…しかし「制度の壁」 ドキュメンタリー話題で受賞相次ぐ",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15ZHA5SUpuU3k4cWdvaTFTQ3VxMXFZVUZMQXZYRE94aWQzR1M0dDI1X0pwNTFCZ0Q2aEJOYUdRUDJTNXAxaFpxWmY5VlV2dU9BeXdtSkpCazFsTlJ1QTJLMlpheHVNblYwREhneUs0RVo3TkRwVjU1ZVVB?oc=5",
-     "publishedAt": "2026-12-28T22:34:59.000Z"
-    },
-    {
-     "id": "94b1293091b2",
-     "title": "「経営の神様」の就活は苦戦続... (12/29)",
-     "source": "47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyejhVQnFGdmMyd0YxUnZ1MTdUSzZlUHJBNHo0VzNqYmRGZnpnSzdaVjBaSmk2a3dyTTROLWZ5V2s1c0EzVGE5ZGlsSQ?oc=5",
-     "publishedAt": "2026-12-28T21:30:00.000Z"
-    },
-    {
      "id": "4cc368b9edef",
      "title": "森保一氏が今後に言及「絶賛、就活中です。複数のチームが関心を寄せてくれて話をしています」国内外を問わずに監督業を続ける意向「日本人も絶対できる」（デイリースポーツ）",
      "source": "Yahoo!ニュース",
@@ -840,18 +847,25 @@
      "publishedAt": "2026-12-28T14:23:30.000Z"
     },
     {
+     "id": "ca3586c1ad21",
+     "title": "新卒採用３月１日説明会解禁 早期化定着、規模縮小も",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGMW1LVFhDTlpjUkpOWjJpbHpwSEk3Y251bWQ5Rkw3bDBaX3FhamFsUkl1UVJDV0RZN0hIcTNmUzRTR0lIZ3Z5QkFFNV8xSkdCY2c?oc=5",
+     "publishedAt": "2026-12-28T08:00:00.000Z"
+    },
+    {
+     "id": "8ffcd84bac3f",
+     "title": "岡山県内 実質選考終え内々定も 新卒採用 ３月１日に説明会解禁",
+     "source": "山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DLUk2TmdlTXJuSFJKQmNrZ3FWYXNEM1VWT3RlZ3RwNzd4bEQ5Ty1fUlVRTnFla3I3RE9qaVJFQmhlZU9lVFFteVNWSUFBc0taUUE?oc=5",
+     "publishedAt": "2026-12-28T08:00:00.000Z"
+    },
+    {
      "id": "b928709ddb1c",
      "title": "地主[3252]：テレビ東京の特別番組にて当社の新卒採用に関する取組が紹介されました 2026年12月28日(適時開示) ：日経会社情報DIGITAL",
      "source": "日本経済新聞",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KMEtCT2w0Z21qb0tBMUFpV1VYa3FGc0g1aXRrV1BjTTdBbXhzV21OeDg2ZWRVazktNUljNHM2Qms3ay1nTWF4NTB6Y2Q1c3FSaFJiMklsYXZJNFI0RkFHT1pLSXhoUEtPOWc?oc=5",
      "publishedAt": "2026-12-28T06:30:00.000Z"
-    },
-    {
-     "id": "f1d7f47cd044",
-     "title": "日本の労働者、定年退職控え「就活」という選択",
-     "source": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkpPWjVDT1dQSXZ0Z0ltS2puQ0tMNFpNOWpjdTZpY084dDVoOUVEbXppbG9LZUlxRVlhQW5sY0NOTVVmZXJBdmQySDlNaFhPRXRMNVFwdXdJQ3cyLWxadk80X0doUTNnRndoWGY0TUlDV0tOeDhFQTJ4eHFnLTMtTl83OFhVbjV1bmVqdHc2UVIzVXRNeVE?oc=5",
-     "publishedAt": "2026-12-28T06:14:00.000Z"
     },
     {
      "id": "fa4b882bd727",
@@ -866,90 +880,139 @@
      "source": "秋田魁新報電子版",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xenhISVhGOV92TG1fN0RSYzVmX2FmRGxCd2NkZWIwRGc3VU1zT2FPb3E5dTRGME9SaGhWb3p5MzNDNkFoSnBsMERpT2hxQ2xxTUI5XzYxUmZBTWRHNVdiVHZ3?oc=5",
      "publishedAt": "2026-12-28T00:30:00.000Z"
-    },
-    {
-     "id": "9a67eaf95db6",
-     "title": "就活開始、３カ月前倒し 卒業 １ 年前の３月から",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mbHNOWFhSNzhZR3ZURWR4MVFjbnRfTFRhaXp5NkVranU2TjJhS0NZajh5RGRWZEFFQ2h6V0NPSTVUaWlBMG9ZNHMwOFVYMVdlZXB3ZFZ1dmxQbksxUFNoblJQZnVtR3pTNU5EcEtSQmhzWWVyakZuendUUUU?oc=5",
-     "publishedAt": "2026-12-27T23:11:19.000Z"
-    },
-    {
-     "id": "1ca3b16a0e33",
-     "title": "兵庫・姫路市の就活イベントに「サクラ」動員 4年で171人に報酬 5000円と交通費も（テレビ朝日系（ANN））",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjTWhOWml1VENGbWJSUlNKaGhpeHpKNng3Zk9TYzdJRlhua3ZwQ1VnU0VwS1hrbEVJbzdnUXBsZzJpX0hjOExEWERfa2dQSU1CLTdmY3l3ZFpzQmRzenFtX2xCQVFmMmFGaE5WY1A1S201a2k1VERfZzJ3N1NUb1U?oc=5",
-     "publishedAt": "2026-12-27T00:31:41.000Z"
     }
    ]
   },
   {
    "id": "economy",
    "name": "経済",
-   "updatedAt": "2026-12-30T01:30:34.427Z",
+   "updatedAt": "2026-12-31T01:16:23.114Z",
    "articles": [
     {
-     "id": "954de048b4ed",
-     "title": "東証10時 日経平均、上げに転じる 一時300円高 出遅れ物色支え",
-     "source": "日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KOWZrc1RrVVRkbmpWSm5BX09GMlEwc19YWFg1RHNrS3VSTkJSSHJPZTRSTG9XZEI4bGcySjlhMTlfZ3Fsa2lBdkxMU1hYOHpNdEU2NEtrMkxNbzMzYVdjUmZMS3pNeGFMWGRHUw?oc=5",
-     "publishedAt": "2026-12-30T01:14:14.000Z"
+     "id": "00327c7d9e01",
+     "title": "韓国の12月消費者物価上昇率2.9%、中央銀行への利上げ圧力続く",
+     "source": "BigGo ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYVkYtVk51RGotaVVQU3R2S2xFcGZVYlRFM0JpMEdwRW43Q1Z4WnNsTnFuRXBoeVVMb2I3YVZTR1JPXzdPbTdUMHhadXQ0c1NxY1pJVGpjRC1QWWc3bkVJUG9QTHRpSFJDT3RhUl9ncEVmN01F?oc=5",
+     "publishedAt": "2026-12-31T00:35:00.000Z"
     },
     {
-     "id": "2db046c1b146",
-     "title": "10時の日経平均は254円高の6万1009円、ファストリが26.70円押し上げ(株探ニュース)",
-     "source": "Yahoo!ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWlJlY09YWVdOU0pXcXAwbFhUMnh5MEc5dWNSUG5kM1JSTE50TFJMd1pZUmEzRkRYMzA3N0tVam5fRGpoTS1YTXlTTTU3MU5NemF0elhZanJ5VGp5bzE5eHpLdnRfYkhHamxNQV9sekJtWUxYaHdyTjhjRC1VSHFLUkJkMHB2ZnM?oc=5",
-     "publishedAt": "2026-12-30T01:01:43.000Z"
+     "id": "0febd74c5a04",
+     "title": "韓国、年間物価2.7%上昇で3年ぶり高水準…石油類12.6%急騰が押し上げ",
+     "source": "BigGo ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvaS1HdnY5T2RndERtMlBHSHRMX1doT282UDQ4SmdQYXRyb2pSa19kRDBjbUM0UXhJZjFiU2lVeXF5TU84TlVhdkxxT0lTVlVyNVFlWXVnXzVYX01ZWTRnc2ZYb3p2emczNTdSS1NqWi1qS1V5?oc=5",
+     "publishedAt": "2026-12-30T23:35:00.000Z"
     },
     {
-     "id": "16d64c11d918",
-     "title": "日経平均がプラス転換(株探ニュース)",
-     "source": "Yahoo!ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSXZyVWx6NDdSaUE0bjNfaENZMlhRVGEtY0gyTXdmWElIaUhUNm5GYjN2MXdXNVBqcWlLRjJJSjg3cHJCSXRMdGEzQ205SXhGZFE1WXhHbWVRSk1JNThadkx6S1psY2RqNU9FZHlzR2MtQ21qVUtjdldnVG9GaUN1em1NMThyWlU?oc=5",
-     "publishedAt": "2026-12-30T00:44:18.000Z"
+     "id": "9c90a3674722",
+     "title": "＜正論＞神宮式年遷宮継承は国史の指標 日本経済大学准教授・久野潤",
+     "source": "産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIN3hHYm9tSDlqN2JpSDB5TEJmU3ZuTFBDWFFJNnZrcVdBT1NZU2lsdllEbGFMVzRfbFl6bzFjWFN4b3I1NkR0czBlY3dTX1hZcWlUcDhLMm1CdjVzRjYyU21XZ2tXaU1WUTY0ZjBTdDFESHBnWlE?oc=5",
+     "publishedAt": "2026-12-30T23:00:00.000Z"
     },
     {
-     "id": "10227befd50d",
-     "title": "日経平均は反落で寄り付く、米株安を嫌気 バリュー株には買い",
+     "id": "181fd46287ae",
+     "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ",
      "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZzVIdE9sLVlvSnc4WXpqRXktWDQtTHpOVXFEU2pkMDBvaWV1VWNaTVRQRzVuOUxyMWF1SGhKSUVUaEcwVThvbm1zMnBvSmxiZ0VaTmRvWlpRbVFtOEhYZHF5MGVZYm95VDVNUFNfeDNnRExnU1FWS0NnU05SZ0pjb001YzRsQQ?oc=5",
-     "publishedAt": "2026-12-30T00:36:33.000Z"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5",
+     "publishedAt": "2026-12-30T22:59:08.000Z"
     },
     {
-     "id": "3e52454d8b3b",
-     "title": "日銀の利上げに不動産価格の上昇、住宅ローン減税・iDeCoの拡充も…2026年の不動産・金融・税制・資産運用・相続を振り返る",
-     "source": "Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSVjR6RGxmWjlDOGpsbzUwYWF2RHd3cWtLQ2pXXy1OTFpYOG11NGlSdThMTzcxZ0VrTmJGVk1PWldXNVVBQWNFTXlBYnBobXNyMkNUdHd3a2tuU2ZqV0I3cHVpY3dtbmxPMndIaWpOdHQwVUZjNnVId21YM18zUlU?oc=5",
-     "publishedAt": "2026-12-30T00:30:37.000Z"
-    },
-    {
-     "id": "8f3bdad9b802",
-     "title": "日経平均は反落、ＴＯＰＩＸは３日続伸スタート＝３０日寄り付き(ウエルスアドバイザー)",
-     "source": "Yahoo!ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkRXWlZUTjJVQ1NISnlXa0p2N0RFR0w3NW9lMWZ0UnNIVWhiR0FsSkFDbWlzaXotVmVaNHFWcXd4TDg0VVBIWG5lZV81aldQUjFOeHJsb3NJWVB6VzFwR1dLNFd0dVppcy1xTmw4dzhmMHBTQ3ZnMEF5R2pKcHBzanZEV2pVbDg?oc=5",
-     "publishedAt": "2026-12-30T00:12:30.000Z"
-    },
-    {
-     "id": "b0bb60459218",
-     "title": "日経平均、反落で始まる 米半導体株安で",
-     "source": "日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pamVvcnhnNU5PdS0zQjhyVFYtbm42UjJOd0NpTGZQQjdtWDFKRVZPNGFBcmQ5OXNDYTlfX3JtMy1vVUw2Vm43VFlEQ2lYWVA0TU0xX2l3dkIwVWZtc05rMXJzMGZQOXBVUHpMUw?oc=5",
-     "publishedAt": "2026-12-30T00:10:05.000Z"
-    },
-    {
-     "id": "a2bfec244d6e",
-     "title": "日経平均株価の指数情報・推移",
-     "source": "Yahoo!ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-     "publishedAt": "2026-12-30T00:00:05.000Z"
-    },
-    {
-     "id": "208794fb368b",
-     "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記）",
+     "id": "66d825575c60",
+     "title": "シカゴ日経平均先物 大取終値比 505円安 （12月30日）",
      "source": "株探",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
-     "publishedAt": "2026-12-29T23:14:15.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pdkdVd2xYRVNBbFRiUGRiQ2RXRVJKVzdicjRRSGxJRjJyZzI1QVhhbndDZFF0cUZNNEg1cUZzZE5EZy13OGVhakhyV25oSTBkNUV0NlgyOExLZy0zX0JoTA?oc=5",
+     "publishedAt": "2026-12-30T22:50:32.000Z"
+    },
+    {
+     "id": "f09fe6d068da",
+     "title": "物価安定で追加利上げ適切 大幅上げ主張も―米ＦＲＢ会合要旨",
+     "source": "時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YWW5qMU4xcWRQdDFTckg2eUZCTUs5QUgxMUxNNDBEOFlHOE8xV1FDT05GeTI3MHBKcnZoZU1LekVOTlRQMzdDUGI2WFJGM0c0d2FNWEZWTWtmckNHLTJiYjNUbw?oc=5",
+     "publishedAt": "2026-12-30T22:33:00.000Z"
+    },
+    {
+     "id": "419ddfa63bf5",
+     "title": "シカゴ日本株先物概況・30日 日経平均先物は25円安の6万0685円",
+     "source": "日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0dFlldmx4V0NGR1oxc1pXa25NU0hoc1Y4WWZYblRDS1ZfY1ZRV0g5QzNybmFkS3dhZFZUY05FXzQ0T2M0MnpDN0dqRUpnMExyR2FEVTV1eUN4bjVneWQyR2hlSGxlWVMxb04yZw?oc=5",
+     "publishedAt": "2026-12-30T21:31:56.000Z"
+    },
+    {
+     "id": "98f2e371e341",
+     "title": "自民党を救った高市政権は日本経済を救えるのか、10兆円規模の財源なき減税・給付が問う「責任ある積極財政」の持続可能性",
+     "source": "ダイヤモンド・オンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jODVzeHB3aVlzWDVtX2wyUjMzaWRPckFNdVlDRWlrNTJGMlZpUlQwT2FsUk4waEEyRktGRGdKUTVVa2NhWU05UGJDS00?oc=5",
+     "publishedAt": "2026-12-30T19:25:00.000Z"
+    },
+    {
+     "id": "915af94e91e3",
+     "title": "【FOMC議事要旨】「多くの参加者が物価圧力が根強く、より広範だと認識」(フィスコ)",
+     "source": "Yahoo!ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNalpka0xRQ3dQRWtiLTJyZVZiZF9IS2ZTUktUdVlNNzNVUThzOEJ2NmU3Yi14Q0hkU1FfRGkxc2plb1RWN1pMYUJTVDJZeWxKS3VMbTNVRks5X0RjZWt4LWF4V3NibWFfWTBPMDZPQmZXb1UyemNuMWlqQXNTY3QtRE1SLWM5MFU?oc=5",
+     "publishedAt": "2026-12-30T19:13:34.000Z"
+    },
+    {
+     "id": "d4f7a6082238",
+     "title": "日経平均が年間20％超の上昇で終了、円と国債は下落",
+     "source": "アラブニュース",
+     "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOa2JTclN0STZDQ0NQbzdLSlo2Y0IyVEVPY2Rqbmx5UXZtSFhpMC1GaVdfM3FmWFRGRUg2Z01iWTh3NXNSeWROWWVXa2w0LUVpRUhyMHdsaEhISGc4SzdUMHBmS2E4YTZfMmVwdmZ4VUVSdzA4VHZ1RFR1a3JqaDluaXhEb1BLaE1ic2k2Ml9JRzZOenBUQ215X0dXWFF0TlB4c21ZOFJjUllyOUp5ZjNyRVc0NGRrUTBUemozYm54THBkZWxrRlJHZ1FOSEk3azBKTWEzb3N0M1JuM0trUGE4X0d4b0U4Uzh4NGNvZUxtU1JrRXVVa2NEQU1RLTUwOXV0THpSZ3B5em1iM1FQQ2JjaW1VSDNyQkxzUVd2RGMxbnp0VXV2TnpjcGxFc00zT2s5OGxxcmpDcTZLcElMYjhzT3VTWXY0dndncWMxUjAxWkg1dw?oc=5",
+     "publishedAt": "2026-12-30T18:49:05.000Z"
+    },
+    {
+     "id": "5faee352839a",
+     "title": "【テクニカル】日経平均株価テクニカル分析－5日線を支持に連続陽線で終了",
+     "source": "外為どっとコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNTgtUFVMbG9lMGlTb3BvUWVZdDh0Ry1SQ1M3YXowYkdmb3BzMzhyZlRxWlB6R3l6X0x0c2puNExtVHdLVEFaM1VsaUdJdzViVkpfMnFsRzJQVjduYndrVFM4QQ?oc=5",
+     "publishedAt": "2026-12-30T15:43:55.000Z"
+    },
+    {
+     "id": "b4825ddd4b20",
+     "title": "黒田前日銀総裁、物価次第で想定上回る利上げもー正常化は正しい フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "source": "TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtckw0TUJqV3lkcGFBWHE5cnFOMGFCTUdxZm5SYUdIUFlSdGwyNGJXU3cySVVpT2V4UVhJZkRzd1JWZ1ZQREFOSUdnQXF2YWktT2pUVi02b2wzQXFDd2xtR3dXazdzcUNHdENYNU9mRk9odE8tcnJERGxLX2g?oc=5",
+     "publishedAt": "2026-12-30T15:22:40.000Z"
+    },
+    {
+     "id": "db11cbe48bf3",
+     "title": "高市総理 大納会で「ロケットスタートで日本経済を引っ張る」 年末終値が初の6万円超",
+     "source": "テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tVUNUTzFvTEpvZ1RydGl1RWk0WkVrR1Mzd01kTlYxbHJub3VzQ1hUT0YyZTRDeHp3YUh2QWtldldYblF6NFRMQk5WY3ZQQWV5ZjJuazBUWHVab1dCb2hycjRXZi15LWJ1WmRxTE9sekRhdw?oc=5",
+     "publishedAt": "2026-12-30T10:34:34.000Z"
+    },
+    {
+     "id": "636449a51371",
+     "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
+     "source": "野村證券",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
+     "publishedAt": "2026-12-30T08:17:13.000Z"
+    },
+    {
+     "id": "39756096588d",
+     "title": "12月の日経平均、989円高 3カ月ぶり上昇",
+     "source": "日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NMjFOSmY5eGlyNmJJTlBNaU13TDNZOWNFOXZjQzBlN2ZyNjA5aWpXcVRHcW5aN3A1dFBnVW91VkNyM3pPbTN1WUVyQlEzRTdHSzc0NWhyV21SemZqaVp0OGxOU004MEtuOWNuVw?oc=5",
+     "publishedAt": "2026-12-30T08:13:09.000Z"
+    },
+    {
+     "id": "3298fe111e3d",
+     "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大",
+     "source": "朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rdlc2TzRBbDY3Um5oNEloYlhmaXZGX2I0SjdrVUZLNFJGNnpqMXZWZGg3OG5HSTBGNkFoZWNWZVdrcmt3MENJWFpIbHd6ZkRlT1lVdjFrN1RwTjgxbTM4YUVjd2NBQlE?oc=5",
+     "publishedAt": "2026-12-30T06:37:24.000Z"
+    },
+    {
+     "id": "fecc1af64815",
+     "title": "物価タイムトラベル拡大版【ウォークマン当時いくら？▽令和は初任給100万円!?】",
+     "source": "テレビ東京",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXhWREh4dXRXQ3RieU84eU9uanRXazM5TmtTV0RVbnBzOEZMRzNhUUVXRUNMRUZrMlA2THJlQ1ZfRnNkVDd3YUNqQUNLaGduVGk3S2VSUjdLNzNFN0Qwb0dnbWo1RTlNcTMtbmU0M0ptQ3dmS28tTGtEZWM2OXFhY2kxTmZUcHBaYmk5NFotUFFydw?oc=5",
+     "publishedAt": "2026-12-30T04:50:45.000Z"
+    },
+    {
+     "id": "6c2943aa045e",
+     "title": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大",
+     "source": "日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EaVN1MUdNdlhYbHNvb0wtMEtpLUctNVJvUTZTTXJYWjQwc3ZEN1Nhb3NVWWdYOXhmcTlJdjgyWmFydzdKYWVNbFAzVG5hN21VbGhJR1Z1UkNfNHJJcnU2TjkyRDUzRjRYSjQ1MQ?oc=5",
+     "publishedAt": "2026-12-30T02:56:20.000Z"
     },
     {
      "id": "1402dfd82be4",
@@ -963,70 +1026,7 @@
      "title": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
      "source": "Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nLTQ0bE9Id1ZWWDNHX1gta2JzR1dGTk50MGxydTRjWFJHVlBiVDNLTUpJWUV1OVQ5cUlpRnFaS0kzUWwwOHpIcE1NMTZGNUJVU1lHQzl5bEhyb2RLTHg1dGlOOXlmNFFrTGdnTjNKRm5NUkVZS3V4dVJtWlI1TlE?oc=5",
-     "publishedAt": "2026-12-29T22:47:36.000Z"
-    },
-    {
-     "id": "f590a315fafb",
-     "title": "鹿児島市の物価高騰対策のギフトカード事業 利用額上位7社はスーパー 市「家計の負担軽減につながった」",
-     "source": "南日本新聞",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aem9nWE5QQ001ekxMbVVZZ2lhOEpyYXdaaGtNOGhrLTFCaDJfLTFIdkh3azdzblBhU19HM3I4bTQxTU5OWGZwcW5SZ3UwMTQ3d1d3WElPVQ?oc=5",
-     "publishedAt": "2026-12-29T22:00:00.000Z"
-    },
-    {
-     "id": "87146a165057",
-     "title": "2027年春闘の賃上げ率 4年連続「5％台」達成できそうか",
-     "source": "毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zdkxyNEZ4SDZfZ2RjcFE3bXlZQU4wQjNPTHNMRmNILVlJbkQ1THhJbkxjc0pBMmdBNHNGR0NGbEEwemNEZFpFQnpfWGRzTS1MMmxDSWZQblpONTVicFhUSmVvbUpLM0tVa0hnVVo0RGZCTnRGOEZCdnlnWTJYNHc?oc=5",
-     "publishedAt": "2026-12-29T21:30:00.000Z"
-    },
-    {
-     "id": "524cefa43840",
-     "title": "日銀総裁、物価上振れ警戒 ２％到達でも「課題多い」",
-     "source": "山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14dUt0MmRlQnMxYUJ6bHdXQmUwRW82MWV2VklEQmZpLVRTajNtVFZwc1JkMVAxN0QwRlBSS18yZnlRd1d4MThCNlhoc0RvSHZtRllaVGVtalRYczRrX2E4UlhyYm4tTno3dFlOVzhmemR4TG8?oc=5",
-     "publishedAt": "2026-12-29T20:52:40.000Z"
-    },
-    {
-     "id": "110ed1405108",
-     "title": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く",
-     "source": "日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGRJSnpCQlBwQWtRX29LdWRyWWhwVXVsalpwSjFpV0tpckpmSER3Z2tIMkZTNE1ZREd3SU8zUVczUW9SbjlqYVF6OVpCU0M0endHMEZ3Z1JwQVZrWF85RE1fMzNOU3V6WTBVeUhMMWZUOFBkTW1qYzREOXBoQkRHenNsbG1URmo5bkMyN0VrQU1oQkZ2RldmUm9BSjVMLWVVWWpr?oc=5",
-     "publishedAt": "2026-12-29T20:00:00.000Z"
-    },
-    {
-     "id": "22a9fc861a09",
-     "title": "2027年日経平均株価「上昇基調」の鍵はAI投資と景気の持続性、テールリスクは米AI大手企業の巨額“簿外債務”",
-     "source": "ダイヤモンド・オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wMUV4RzgtQjdabWRBWWRQb2I0MnBDYVVnQnR5V2c2VlZNSUx1a2V3QzZrRjhPMkJVNWQtQUhlNllNQS1jekxBNmI4YUY?oc=5",
-     "publishedAt": "2026-12-29T19:35:00.000Z"
-    },
-    {
-     "id": "636449a51371",
-     "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
-     "source": "野村證券",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
-     "publishedAt": "2026-12-29T14:40:11.000Z"
-    },
-    {
-     "id": "150eb825ee44",
-     "title": "韓国、所得税の課税区分見直し 物価上昇で負担軽減策",
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWk1KWWw1UDVWQjloRnI3QzhtSHpaUldidU5iUVdYUHFENGw3VG9IbE5Kczk1S2xieUpIQmRTMzVBZjFNZVZyeDVkNXdkdEZud0h5amtRYUxZRWhSTFk1a21YOXFWZmtNbnZPU2VpU042TDhSSi1pU09aQzFRREU4b2pKMDJnZw?oc=5",
-     "publishedAt": "2026-12-29T08:09:22.000Z"
-    },
-    {
-     "id": "a7cceb52f9f3",
-     "title": "2027年 日本経済展望 真価が問われる正念場",
-     "source": "日経CNBC online",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4bXliSEJ3dDBEWHFiTV9mWDBMLVJMMkN4bXRQQkdFTkF3YUwzdDVTNm90Zi1MSE5XOGFVaTB6QlB0OTVaREtibS1GcV95bEloVWF2QQ?oc=5",
-     "publishedAt": "2026-12-29T06:47:00.000Z"
-    },
-    {
-     "id": "fecc1af64815",
-     "title": "物価タイムトラベル拡大版【ウォークマン当時いくら？▽令和は初任給100万円!?】",
-     "source": "テレビ東京",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXhWREh4dXRXQ3RieU84eU9uanRXazM5TmtTV0RVbnBzOEZMRzNhUUVXRUNMRUZrMlA2THJlQ1ZfRnNkVDd3YUNqQUNLaGduVGk3S2VSUjdLNzNFN0Qwb0dnbWo1RTlNcTMtbmU0M0ptQ3dmS28tTGtEZWM2OXFhY2kxTmZUcHBaYmk5NFotUFFydw?oc=5",
-     "publishedAt": "2026-12-29T01:04:58.000Z"
+     "publishedAt": "2026-12-29T22:42:17.000Z"
     }
    ]
   }
